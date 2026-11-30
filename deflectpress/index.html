@@ -42,8 +42,8 @@
         "applicationCategory": "EngineeringApplication",
         "applicationSubCategory": "Pavement structural evaluation",
         "operatingSystem": "Windows",
-        "softwareVersion": "1.7",
-        "fileSize": "731KB",
+        "softwareVersion": "1.8",
+        "fileSize": "766KB",
         "downloadUrl": "https://apppress-store.github.io/downloads/DeflectPress-FWD-Analysis.exe",
         "image": "https://apppress-store.github.io/assets/deflectpress-icon.png",
         "screenshot": [
@@ -111,6 +111,8 @@
             "acceptedAnswer": { "@type": "Answer", "text": "Yes. Export .fwd files on the FWD Data page writes imported or pasted falling weight deflectometer data in the KUAB .fwd text layout: the header records, one D line per drop with GPS and time columns, comment lines and the footer. The files open again with Import .fwd files, and each one ends with a note saying which columns DeflectPress filled or modified." } },
           { "@type": "Question", "name": "Can I paste FWD data from Excel?",
             "acceptedAnswer": { "@type": "Answer", "text": "Yes. Paste the table and pick what each column is (chainage, drop no., load, D0 to D8, air or pavement temperature, latitude, longitude, altitude, time, comment); common headings are detected for you. Raw KUAB .fwd lines (J, D and C records) can be pasted directly as well." } },
+          { "@type": "Question", "name": "How is milling considered in the overlay design?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Enter the milling depth and whether the FWD test was done before or after milling. Tested before milling, the remaining life uses the full thickness and the new layers are designed on the bituminous thickness left. Tested after milling, the tested thickness is what is left, so nothing more is deducted. The result is the total new bituminous thickness, including the milled depth put back: do not add the milling again. IRC:115-2014 has no milling formula; this is an engineering method based on its strain checks, and the cores must confirm that the part left is sound." } },
           { "@type": "Question", "name": "What does DeflectPress not cover?",
             "acceptedAnswer": { "@type": "Answer", "text": "Rigid pavements (IRC:117), Benkelman beam deflection (IRC:81), FWD formats other than KUAB .fwd and pasted tables, and a cemented-base fatigue criterion. It is an engineering design aid: results must be compared with distress data, test pits and cores, and the engineer is responsible for the inputs and the adopted design." } }
         ]
@@ -168,18 +170,18 @@
           <div class="cta-row">
             <a class="btn btn-amber" href="/downloads/DeflectPress-FWD-Analysis.exe" download="DeflectPress-FWD-Analysis.exe">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-              Download for Windows <small>731 KB · .exe</small>
+              Download for Windows <small>766 KB · .exe</small>
             </a>
             <a class="btn btn-soft" href="#features">See what it does</a>
           </div>
           <ul class="facts">
-            <li class="inset-pill">v1.7</li>
+            <li class="inset-pill">v1.8</li>
             <li class="inset-pill">Single .exe · no install</li>
             <li class="inset-pill">Light &amp; dark</li>
           </ul>
           <details class="hash">
             <summary>Verify the download (SHA-256)</summary>
-            <code class="inset">B198CFFFF2758511E89D9B409545136B852143B7977D5AFF2EB68B0A807620C7</code>
+            <code class="inset">483897854780F50542727003CFC6B89A53556678283A1765659F4146AF856015</code>
             <p>In PowerShell: <code>Get-FileHash "DeflectPress-FWD-Analysis.exe"</code></p>
           </details>
         </div>
@@ -304,6 +306,22 @@
             </ul>
           </div>
           <div class="shot-well inset"><img src="/assets/deflectpress/remaining-life-overlay-design.webp" width="1200" height="767" loading="lazy" alt="Remaining life and IRC 115 overlay design per homogeneous section"></div>
+        </article>
+
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>Milling before the overlay</h3>
+            <ul class="features">
+              <li><b>New in v1.8:</b> enter the <b>milling depth</b> by chainage on the Layers page, and whether the FWD test was done before or after milling</li>
+              <li>Tested before milling: backcalculation and remaining life use the full thickness, and the new layers are designed on the thickness left. Tested after milling: enter the thickness left, and nothing more is deducted</li>
+              <li>The result is the <b>total new bituminous thickness</b>, including the milled depth put back, with its BC / DBM split and the rise in level</li>
+              <li>Checks for milling deeper than the layer, less than 50 mm left, all bituminous milled, a lower finished level and milling that changes within a section</li>
+              <li>For roads tested before milling, at least 50 mm total bituminous (left + new) is kept. This is an app limit, not an IRC one</li>
+              <li>IRC:115-2014 has no milling formula, so this is an engineering method based on its strain checks (cl. 8.4, App IV). The part left is taken to have the same modulus as the whole layer: check the cores, as the design is not safe if cracks start from the bottom</li>
+              <li>Projects without milling give the same design results as v1.7. Open projects with milling in v1.8 or later: older versions ignore the milling</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/deflectpress/milling-depth-fwd-overlay-design.webp" width="1200" height="767" loading="lazy" alt="Milling depth and FWD test before or after milling on the Layers page of DeflectPress"></div>
         </article>
 
         <article class="feature-row raised">
@@ -454,6 +472,10 @@
         <details class="raised">
           <summary>Can I paste FWD data from Excel?</summary>
           <p>Yes. Paste the table and pick what each column is (chainage, drop no., load, D0 to D8, air or pavement temperature, latitude, longitude, altitude, time, comment); common headings are detected for you. Raw KUAB .fwd lines (J, D and C records) can be pasted directly as well.</p>
+        </details>
+        <details class="raised">
+          <summary>How is milling considered in the overlay design?</summary>
+          <p>Enter the milling depth and whether the FWD test was done before or after milling. Tested before milling, the remaining life uses the full thickness and the new layers are designed on the bituminous thickness left. Tested after milling, the tested thickness is what is left, so nothing more is deducted. The result is the total new bituminous thickness, including the milled depth put back: do not add the milling again. IRC:115-2014 has no milling formula; this is an engineering method based on its strain checks, and the cores must confirm that the part left is sound.</p>
         </details>
         <details class="raised">
           <summary>What does DeflectPress not cover?</summary>

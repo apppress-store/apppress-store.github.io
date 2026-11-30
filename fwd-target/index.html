@@ -42,8 +42,8 @@
         "applicationCategory": "EngineeringApplication",
         "applicationSubCategory": "Pavement structural evaluation",
         "operatingSystem": "Windows",
-        "softwareVersion": "1.0",
-        "fileSize": "332KB",
+        "softwareVersion": "1.1",
+        "fileSize": "367KB",
         "downloadUrl": "https://apppress-store.github.io/downloads/FWD-Target.exe",
         "image": "https://apppress-store.github.io/assets/fwd-target-icon.png",
         "screenshot": [
@@ -78,6 +78,8 @@
             "acceptedAnswer": { "@type": "Answer", "text": "No. Targets are bands per homogeneous section, for planning and checking only. FWD Target never writes deflection readings for stations or chainages: the field checklist lists the test chainages with every reading column left blank, and only the FWD records the deflections." } },
           { "@type": "Question", "name": "How does the survey check work?",
             "acceptedAnswer": { "@type": "Answer", "text": "Load the KUAB .fwd files or a DeflectPress project. For each section it shows the normalised D0, the characteristic D0 (15 % of the values higher), the points above and below the target band at the survey's own pavement temperature, and the overlay that the D0 indicates. A full DeflectPress analysis of the survey at the design section breaks gives the complete IRC:115 result." } },
+          { "@type": "Question", "name": "Can FWD Target allow for milling?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Enter the existing crust as it is before milling, the milling depth, and whether the FWD survey is done before or after milling. The target deflection is for the thickness when surveyed, and the new layers are designed on the thickness left. The new BC + DBM you enter is the total new bituminous, including the milled depth put back. IRC:115-2014 has no milling formula; this is an engineering method based on its strain checks, and the cores must confirm that the part left is sound." } },
           { "@type": "Question", "name": "What reports does it make?",
             "acceptedAnswer": { "@type": "Answer", "text": "A Word report (inputs, method, targets, bowl tables and charts, self-check, survey plan and survey check), an Excel workbook, and a separate Excel field checklist for the survey team." } }
         ]
@@ -135,18 +137,18 @@
           <div class="cta-row">
             <a class="btn btn-amber" href="/downloads/FWD-Target.exe" download="FWD-Target.exe">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-              Download for Windows <small>332 KB · .exe</small>
+              Download for Windows <small>367 KB · .exe</small>
             </a>
             <a class="btn btn-soft" href="#features">See what it does</a>
           </div>
           <ul class="facts">
-            <li class="inset-pill">v1.0</li>
+            <li class="inset-pill">v1.1</li>
             <li class="inset-pill">Single .exe · no install</li>
             <li class="inset-pill">Light &amp; dark</li>
           </ul>
           <details class="hash">
             <summary>Verify the download (SHA-256)</summary>
-            <code class="inset">D3B1D2DF80C5785BEF632659A10DB6B115274A555D300D8C8FBFAC729C5B359F</code>
+            <code class="inset">DA58CDABC6F2A87761479F51BAF39719E2817F468578C4B3F7F34825B5430F91</code>
             <p>In PowerShell: <code>Get-FileHash "FWD-Target.exe"</code></p>
           </details>
         </div>
@@ -173,9 +175,14 @@
               <li>Existing BC, DBM, WMM and GSB, subgrade CBR and the planned overlay (BC + DBM) for each section</li>
               <li>Road category, carriageway (single, intermediate, 2-lane, 4-lane), condition Good / Fair / Bad, terrain and design msa</li>
               <li>Starting moduli from IRC:37-2018 (subgrade from CBR, granular from thickness); inputs outside the IRC:115 App III.8.4 ranges are flagged</li>
+              <li><b>New in v1.1:</b> <b>milling depth</b> for each section, and whether the FWD survey is done before or after milling. Enter the existing crust as it is before milling; the new BC + DBM is the total new bituminous, including the milled depth put back</li>
+              <li>The target bowl and remaining life use the thickness when surveyed, and the new layers are designed on the thickness left. The rise in level is shown</li>
+              <li>For a survey before milling that leaves less than 50 mm, the total bituminous (left + new) must be more than 50 mm. This is an app limit, not an IRC one</li>
+              <li>IRC:115-2014 has no milling formula, so this is an engineering method based on its strain checks. The part left is taken to have the same modulus as the whole layer: check the cores, as the design is not safe if cracks start from the bottom</li>
+              <li>Open projects with milling in v1.1 or later: v1.0 ignores the milling</li>
             </ul>
           </div>
-          <div class="shot-well inset"><img src="/assets/fwd-target/fwd-target-design-inputs.webp" width="1200" height="767" loading="lazy" alt="Design inputs: existing crust, CBR and overlay for each homogeneous section"></div>
+          <div class="shot-well inset"><img src="/assets/fwd-target/fwd-target-design-inputs-milling.webp" width="1200" height="767" loading="lazy" alt="Design inputs: existing crust, CBR, milling depth and new bituminous layers for each homogeneous section"></div>
         </article>
 
         <article class="feature-row raised">
@@ -257,6 +264,10 @@
         <details class="raised">
           <summary>How does the survey check work?</summary>
           <p>Load the KUAB .fwd files or a DeflectPress project. For each section it shows the normalised D0, the characteristic D0 (15 % of the values higher), the points above and below the target band at the survey's own pavement temperature, and the overlay that the D0 indicates. A full DeflectPress analysis of the survey at the design section breaks gives the complete IRC:115 result.</p>
+        </details>
+        <details class="raised">
+          <summary>Can FWD Target allow for milling?</summary>
+          <p>Yes. Enter the existing crust as it is before milling, the milling depth, and whether the FWD survey is done before or after milling. The target deflection is for the thickness when surveyed, and the new layers are designed on the thickness left. The new BC + DBM you enter is the total new bituminous, including the milled depth put back. IRC:115-2014 has no milling formula; this is an engineering method based on its strain checks, and the cores must confirm that the part left is sound.</p>
         </details>
         <details class="raised">
           <summary>What reports does it make?</summary>
