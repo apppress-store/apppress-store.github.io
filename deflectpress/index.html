@@ -42,8 +42,8 @@
         "applicationCategory": "EngineeringApplication",
         "applicationSubCategory": "Pavement structural evaluation",
         "operatingSystem": "Windows",
-        "softwareVersion": "1.8",
-        "fileSize": "766KB",
+        "softwareVersion": "1.9.2",
+        "fileSize": "790KB",
         "downloadUrl": "https://apppress-store.github.io/downloads/DeflectPress-FWD-Analysis.exe",
         "image": "https://apppress-store.github.io/assets/deflectpress-icon.png",
         "screenshot": [
@@ -170,18 +170,18 @@
           <div class="cta-row">
             <a class="btn btn-amber" href="/downloads/DeflectPress-FWD-Analysis.exe" download="DeflectPress-FWD-Analysis.exe">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-              Download for Windows <small>766 KB · .exe</small>
+              Download for Windows <small>790 KB · .exe</small>
             </a>
             <a class="btn btn-soft" href="#features">See what it does</a>
           </div>
           <ul class="facts">
-            <li class="inset-pill">v1.8</li>
+            <li class="inset-pill">v1.9.2</li>
             <li class="inset-pill">Single .exe · no install</li>
             <li class="inset-pill">Light &amp; dark</li>
           </ul>
           <details class="hash">
             <summary>Verify the download (SHA-256)</summary>
-            <code class="inset">483897854780F50542727003CFC6B89A53556678283A1765659F4146AF856015</code>
+            <code class="inset">DD4FECE6660869FBD38AB4949FEB7B4E848023DB25768FE482A9AD346111C757</code>
             <p>In PowerShell: <code>Get-FileHash "DeflectPress-FWD-Analysis.exe"</code></p>
           </details>
         </div>
@@ -247,6 +247,9 @@
               <li>Distance from the first test point (0, 250, 500 …) or as in the data; drops with no time left blank or estimated from a start time, survey speed and seconds between drops</li>
               <li>X Y Z by chainage: type or paste latitude, longitude and altitude for each test point, with an optional comment line after the last drop as in KUAB files</li>
               <li>Every exported file ends with a note saying it was exported by DeflectPress and which columns (X, Y, Z, T, comment) were filled or modified, so whoever uses the file knows</li>
+              <li><b>New in v1.9.2:</b> a comment line is written after <b>every test point</b> whose Imp 4 drop has a time and X Y Z, whether or not X Y Z were typed in the export window. DeflectPress builds this line from the Imp 4 time and position (it is not a field recording), and the note at the end of the file says the comment lines were added by the app</li>
+              <li><b>New in v1.9.2:</b> project files (.dfp) keep the GPS and comment of each drop, so a saved project exports the same .fwd files after reopening. Projects saved in older versions have no GPS: paste the data again and save</li>
+              <li><b>New in v1.9.2:</b> pasted tables recognise more column headings, such as <code>Imp Num</code>, <code>chainage_m</code>, <code>path</code> and <code>D0_0mm_raw_um</code></li>
             </ul>
           </div>
           <div class="shot-well inset"><img src="/assets/deflectpress/export-fwd-data-kuab-fwd-files.webp" width="1200" height="895" loading="lazy" alt="Export FWD data as KUAB .fwd files in DeflectPress – header details, drop settings check and end-of-file note"></div>
@@ -319,6 +322,8 @@
               <li>For roads tested before milling, at least 50 mm total bituminous (left + new) is kept. This is an app limit, not an IRC one</li>
               <li>IRC:115-2014 has no milling formula, so this is an engineering method based on its strain checks (cl. 8.4, App IV). The part left is taken to have the same modulus as the whole layer: check the cores, as the design is not safe if cracks start from the bottom</li>
               <li>Projects without milling give the same design results as v1.7. Open projects with milling in v1.8 or later: older versions ignore the milling</li>
+              <li><b>New in v1.9:</b> in the Word reports, the milling details, method, section table and proposal are placed in their own chapters (Format 01: 1.4, 2.6, 2.7.1, 2.8; Format 02: 5.2, 5.8, 5.8.1, 5.9.1) and no longer all in the conclusion. Without milling, the reports are the same as v1.8</li>
+              <li><b>New in v1.9.1:</b> optional <b>uniform sections</b> on the Project page (km from-to). The IRC:115 Table 2 spacing limit is then multiplied by the section length (Note 1) and the largest gap in each lane and section is checked. Left blank, the spacing check is the same as before</li>
             </ul>
           </div>
           <div class="shot-well inset"><img src="/assets/deflectpress/milling-depth-fwd-overlay-design.webp" width="1200" height="767" loading="lazy" alt="Milling depth and FWD test before or after milling on the Layers page of DeflectPress"></div>
