@@ -84,8 +84,8 @@
             "acceptedAnswer": { "@type": "Answer", "text": "Yes. On a real NH project drawing, the LA plan from DWG gives the final LA area exactly (426,896.99 sq.m) and the LA cost (guidance value, sale transactions and adopted) within 0.04 % of the hand-made LC-39 sheet. A real ROB LA cost sheet, imported as-is, gives the same guidance-value total as the sheet, to Rs 0.00003. In the Excel export, all 348 formula cells give the same values after Excel's full recalculation. It is an estimate for checking: the competent authority determines the award." } },
           { "@type": "Question", "name": "How should the road plan DWG be prepared for the LA plan?",
             "acceptedAnswer": { "@type": "Answer", "text": "Put each item on its own layer: PROW edges on PROW, existing ROW edges on EROW (EX ROW, EXT ROW and EXISTING ROW also work), the centreline on CENTRE LINE, chainage text such as 5+050 on CHAINAGE, revenue parcels on PARCEL and the survey numbers on SY NO, village boundaries on VILLAGE BOUNDARY and village names on VILLAGE NAME. Where survey numbers repeat from village to village, use one pair per village, such as PARCEL HANIKE and SY NO HANIKE. Draw in metres and keep it all in one drawing. Other layer names also work: set the role of each layer on screen 2." } },
-          { "@type": "Question", "name": "Does it check NA conversion, land type and nature online?",
-            "acceptedAnswer": { "@type": "Answer", "text": "NA conversion: yes. Check conversion online searches the public Karnataka Land Conversion portal for every survey number in the LA, using the district, taluk and hobli of each village, and adds the conversion orders it finds; converted land is taken as NAK. Type (Govt / Private) and nature come from the RTC, which the app does not read online: download the RTCs from Bhoomi yourself and import a summary without owner names, or use the published 3(A) list." } }
+          { "@type": "Question", "name": "Does it check NA conversion and land type online?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes for NA conversion and type. Check conversion online searches the public Karnataka Land Conversion portal for every survey number in the LA, using the district, taluk and hobli of each village; converted land is taken as NAK. Check Type online reads the Owner Category (Government / Private) of each hissa from Bhoomi (landrecords.karnataka.gov.in/Service2), with the Gov restriction, court stay and alienated flags; owner names are never read or stored. It takes about a minute per hissa, so it checks only survey numbers without an RTC by default, and Stop keeps what is read. Nature (dry, wet, garden) is shown only on the RTC picture, not as text, so it still comes from an RTC summary you import, the 3(A) list or the guidance-value list." } }
         ]
       }
     ]
@@ -159,7 +159,7 @@
           </ul>
           <details class="hash">
             <summary>Verify the download (SHA-256)</summary>
-            <code class="inset">A8D5683BB4428F0C67D692DDA75A4DF0D531FFF7616DDC52841A93DBF887C453</code>
+            <code class="inset">570CBB6EB2880DF2EAC9445A0E90D5FD6897A50A61F5CBC3936AC48F03549053</code>
             <p>In PowerShell: <code>Get-FileHash "LA-Plan-Cost.exe"</code></p>
           </details>
         </div>
@@ -187,6 +187,7 @@
               <li>LA = PROW minus EROW, split by village and by side of the centreline (LA-001, LA-002 …), with area by village; click to fix a face or a village</li>
               <li>Cuts the LA by the revenue parcels into a survey-number-wise statement, with flags where a parcel line is open; type and nature from the RTC summary, 3(A) list or conversion orders (owner names are never read)</li>
               <li>Checks NA conversion online: one click searches the Karnataka Land Conversion portal for every survey number in the LA, village by village, and marks converted land as NAK</li>
+              <li>Checks Type online: reads the Owner Category (Government / Private) of each hissa from Bhoomi, with Gov restriction, court stay and alienated flags; owner names are never read</li>
               <li>Exports the LA drawing (DWG, needs AutoCAD), A3 plan sheets with an index (PDF, normal and with topo), the LA abstract, the survey-number-wise statement and the LC-39 formula LA cost workbook (GV, sale transactions, adopted) with its PDF</li>
               <li>Opens on a “Before you start” list of what to give it, with a drawing layer guide (PROW on layer PROW, EROW on EROW …): the drawing, guidance values, the sale-transaction list, RTC summary, 3(A) list, conversion orders, multiplication factors</li>
             </ul>
@@ -376,8 +377,8 @@
           <p>Put each item on its own layer: PROW edges on PROW, existing ROW edges on EROW (EX ROW, EXT ROW and EXISTING ROW also work), the centreline on CENTRE LINE, chainage text such as 5+050 on CHAINAGE, revenue parcels on PARCEL and the survey numbers on SY NO, village boundaries on VILLAGE BOUNDARY and village names on VILLAGE NAME. Where survey numbers repeat from village to village, use one pair per village, such as PARCEL HANIKE and SY NO HANIKE. Draw in metres and keep it all in one drawing. Other layer names also work: set the role of each layer on screen 2.</p>
         </details>
         <details class="raised">
-          <summary>Does it check NA conversion, land type and nature online?</summary>
-          <p>NA conversion: yes. Check conversion online searches the public Karnataka Land Conversion portal for every survey number in the LA, using the district, taluk and hobli of each village, and adds the conversion orders it finds; converted land is taken as NAK. Type (Govt / Private) and nature come from the RTC, which the app does not read online: download the RTCs from Bhoomi yourself and import a summary without owner names, or use the published 3(A) list.</p>
+          <summary>Does it check NA conversion and land type online?</summary>
+          <p>Yes for NA conversion and type. Check conversion online searches the public Karnataka Land Conversion portal for every survey number in the LA, using the district, taluk and hobli of each village; converted land is taken as NAK. Check Type online reads the Owner Category (Government / Private) of each hissa from Bhoomi (landrecords.karnataka.gov.in/Service2), with the Gov restriction, court stay and alienated flags; owner names are never read or stored. It takes about a minute per hissa, so it checks only survey numbers without an RTC by default, and Stop keeps what is read. Nature (dry, wet, garden) is shown only on the RTC picture, not as text, so it still comes from an RTC summary you import, the 3(A) list or the guidance-value list.</p>
         </details>
       </div>
     </section>
