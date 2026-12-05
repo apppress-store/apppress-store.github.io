@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Axle Load Analysis – Axle Load Survey &amp; VDF Calculation Software (IRC:37)</title>
+  <meta name="description" content="Free axle load survey analysis software for Windows: vehicle damage factor (VDF) by class and direction per IRC:37-2018 Eq 4.1–4.4, axle load spectrum, legal axle load (overloading) check, IRC:SP:19 data checks and Excel import.">
+  <meta name="keywords" content="axle load survey analysis software, VDF calculation, vehicle damage factor, IRC:37-2018, equivalency factor, ESAL, standard axle, axle load spectrum, IRC:SP:19 axle load survey, weigh pad, overloading, legal axle load, MoRTH S.O. 3467(E), Table 4.1 sample size, Table 4.2 indicative VDF, pavement design traffic">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://apppress-store.github.io/axle-load-analysis/">
+  <meta name="theme-color" content="#ECEEF2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2A2D33" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="App Press Store">
+  <meta property="og:url" content="https://apppress-store.github.io/axle-load-analysis/">
+  <meta property="og:title" content="Axle Load Analysis – Axle Load Survey &amp; VDF Calculation Software (IRC:37)">
+  <meta property="og:description" content="Free axle load survey analysis for Windows: VDF by class and direction (IRC:37 Eq 4.1–4.4), load spectrum, overloading and IRC:SP:19 data checks.">
+  <meta property="og:image" content="https://apppress-store.github.io/assets/axle-load-analysis/og-axle-load-analysis.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Axle Load Analysis VDF summary by class and direction">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Axle Load Analysis – Axle Load Survey &amp; VDF Calculation Software (IRC:37)">
+  <meta name="twitter:description" content="Free axle load survey analysis for Windows: VDF by class and direction, load spectrum, overloading and IRC data checks.">
+  <meta name="twitter:image" content="https://apppress-store.github.io/assets/axle-load-analysis/og-axle-load-analysis.png">
+
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/axle-load-analysis-icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://apppress-store.github.io/axle-load-analysis/#app",
+        "name": "Axle Load Analysis",
+        "alternateName": ["Axle Load Survey Analysis Software", "VDF Calculation Software"],
+        "url": "https://apppress-store.github.io/axle-load-analysis/",
+        "description": "Free Windows software for axle load survey analysis: vehicle damage factor (VDF) by vehicle class and direction with IRC:37-2018 Eq 4.1 to 4.4, AADT-weighted VDF, axle load spectrum, legal axle load (overloading) check per MoRTH S.O. 3467(E), IRC:SP:19 and IRC:37 data checks, and Excel import and export.",
+        "applicationCategory": "EngineeringApplication",
+        "applicationSubCategory": "Pavement engineering",
+        "operatingSystem": "Windows",
+        "softwareVersion": "1.0",
+        "fileSize": "182KB",
+        "downloadUrl": "https://apppress-store.github.io/downloads/Axle-Load-Analysis.exe",
+        "image": "https://apppress-store.github.io/assets/axle-load-analysis-icon.png",
+        "screenshot": [
+          "https://apppress-store.github.io/assets/axle-load-analysis/vdf-summary-by-direction.webp",
+          "https://apppress-store.github.io/assets/axle-load-analysis/vehicle-wise-vdf-equivalency-irc37.webp",
+          "https://apppress-store.github.io/assets/axle-load-analysis/axle-load-spectrum-irc37.webp",
+          "https://apppress-store.github.io/assets/axle-load-analysis/irc-data-checks-axle-load-survey.webp"
+        ],
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "publisher": { "@type": "Organization", "name": "App Press Store", "url": "https://apppress-store.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "App Press Store", "item": "https://apppress-store.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Axle Load Analysis", "item": "https://apppress-store.github.io/axle-load-analysis/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://apppress-store.github.io/axle-load-analysis/#faq",
+        "mainEntity": [
+          { "@type": "Question", "name": "How is the VDF calculated from an axle load survey?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Each vehicle's axles are grouped as single axle with single wheels (65 kN), single axle with dual wheels (80 kN), tandem (148 kN) or tridem (224 kN). The equivalency factor of each group is (load / standard load)^4, as in IRC:37-2018 Eq 4.1 to 4.4, and the vehicle VDF is their sum. The class VDF is the mean of all weighed vehicles of the class, loaded and empty, worked out for each direction." } },
+          { "@type": "Question", "name": "Can I use wheel loads from weigh pads?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Loads can be entered as wheel load on one side in kg (axle load = 2 × wheel load), axle load in kg or tonnes, or kN. Import Excel reads a survey workbook with Direction, Sl No, Vehicle Type, Commodity and front and rear axle loads, plus its AADT table and adopted VDF." } },
+          { "@type": "Question", "name": "Which data checks does it run?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Survey duration of at least 24 hours per direction, both directions surveyed, directional VDF difference, sample size against IRC:37 Table 4.1, sample larger than AADT, loaded / empty bias, vehicles under 3 t, axle configuration, missing or duplicate records, axle groups above the legal limits of MoRTH S.O. 3467(E), 'Empty' vehicles that are overloaded, outliers, small samples, adopted VDF with a reason, the Table 4.2 indicative VDF, and weigh pad calibration and toll / weighbridge validation (IRC:SP:19 cl. 6.8.4)." } },
+          { "@type": "Question", "name": "Has Axle Load Analysis been checked?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. On a 367-vehicle survey workbook, all ten class-and-direction VDFs, the averages and the sample, loaded and empty counts match the workbook (largest difference 7e-15). The Excel export recalculates in Excel to the same values. It is an engineering aid: the engineer is responsible for the survey data and the adopted VDF." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('apppress-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="App Press Store home">
+      <span class="logo raised" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><rect x="5" y="8" width="22" height="14" rx="3.5"/><path d="M16 22v4M11 27h10"/></svg>
+      </span>
+      <span class="brand-name">App Press <b>Store</b></span>
+    </a>
+    <div class="top-actions">
+      <a class="icon-btn" href="/#home" aria-label="Search all apps" title="Search all apps">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+      </a>
+      <button class="switch" id="themeSwitch" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
+        <span class="switch-label switch-off">Light</span>
+        <span class="switch-label switch-on">Dark</span>
+        <span class="switch-knob" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ OVERVIEW ============ -->
+    <section id="overview" class="section app-page">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">App Press Store</a><span aria-hidden="true">›</span><span>Axle Load Analysis</span></nav>
+
+      <div class="hero">
+        <div>
+          <div class="app-top">
+            <img class="app-icon" src="/assets/axle-load-analysis-icon.png" width="64" height="64" alt="Axle Load Analysis axle load survey and VDF software icon">
+            <p class="eyebrow inset-pill"><span class="dot"></span> Free · Windows · IRC codes</p>
+          </div>
+          <h1>Axle Load Analysis: <span class="amber-text">axle load survey &amp; VDF</span> to IRC</h1>
+          <p class="lead">Axle Load Analysis is free Windows software for <b>axle load surveys</b>. It works out the <b>vehicle damage factor (VDF)</b> by class and direction with IRC:37-2018 Eq 4.1–4.4, and checks the survey against IRC:37, IRC:SP:19 and the legal axle loads.</p>
+          <div class="cta-row">
+            <a class="btn btn-amber" href="/downloads/Axle-Load-Analysis.exe" download="Axle-Load-Analysis.exe">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+              Download for Windows <small>182 KB · .exe</small>
+            </a>
+            <a class="btn btn-soft" href="#features">See what it does</a>
+          </div>
+          <ul class="facts">
+            <li class="inset-pill">v1.0</li>
+            <li class="inset-pill">Single .exe · no install</li>
+            <li class="inset-pill">Light &amp; dark</li>
+          </ul>
+          <details class="hash">
+            <summary>Verify the download (SHA-256)</summary>
+            <code class="inset">75969EE67C7FF81976DE09302F1F709B71938DA4A44304B44F0971B4822B2300</code>
+            <p>In PowerShell: <code>Get-FileHash "Axle-Load-Analysis.exe"</code></p>
+          </details>
+        </div>
+        <div class="shot-well inset hero-shot">
+          <img class="shot-light" src="/assets/axle-load-analysis/vdf-summary-by-direction.webp" width="1200" height="794" alt="VDF summary by vehicle class and direction with AADT, sample, loaded and empty vehicles">
+          <img class="shot-dark" src="/assets/axle-load-analysis/axle-load-analysis-dark-mode.webp" width="1200" height="794" alt="Axle Load Analysis VDF summary in dark mode">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section id="features" class="section">
+      <div class="section-head">
+        <p class="kicker">Features</p>
+        <h2>From weigh pad readings to an adopted VDF</h2>
+        <p class="section-lead">Paste or import the survey, check it, and get the VDF for each class and direction, with every step shown.</p>
+      </div>
+
+      <div class="feature-rows">
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>Survey data, pasted or imported from Excel</h3>
+            <ul class="features">
+              <li>One row per vehicle: direction, Sl No, type, commodity, front and rear 1–5 loads</li>
+              <li>Wheel load on one side (kg), axle load (kg or t) or kN</li>
+              <li><b>Import Excel</b> reads the survey sheet, the AADT table, the direction names and the adopted VDF</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/axle-load-analysis/axle-load-survey-data-import-excel.webp" width="1200" height="794" loading="lazy" alt="Axle load survey data entry with Excel import"></div>
+        </article>
+
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>Vehicle classes and axle groups</h3>
+            <ul class="features">
+              <li>S single wheel 65 kN, D dual wheel 80 kN, T tandem 148 kN, R tridem 224 kN</li>
+              <li>Groups by number of axles, e.g. <code>4: S D T | 5: S D R</code> for multi-axle vehicles</li>
+              <li>AADT per class, adopted VDF with a required reason</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/axle-load-analysis/vehicle-classes-axle-groups-adopted-vdf.webp" width="1200" height="794" loading="lazy" alt="Vehicle classes with axle groups, AADT and adopted VDF"></div>
+        </article>
+
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>Vehicle-wise equivalency and VDF (IRC:37 Eq 4.1–4.4)</h3>
+            <ul class="features">
+              <li>Axle loads in kN, EALF of each group and the vehicle VDF</li>
+              <li>Gross weight, overloaded groups and outliers flagged</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/axle-load-analysis/vehicle-wise-vdf-equivalency-irc37.webp" width="1200" height="794" loading="lazy" alt="Vehicle-wise equivalency factors and VDF per IRC:37 Eq 4.1 to 4.4"></div>
+        </article>
+
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>VDF summary by class and direction</h3>
+            <ul class="features">
+              <li>AADT, sample %, loaded / empty, VDF direction 1 / 2, average and adopted</li>
+              <li>SD, maximum, loaded and empty VDF, mean gross weight and % overloaded</li>
+              <li>AADT-weighted VDF and the Table 4.2 indicative VDF for comparison</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/axle-load-analysis/vdf-summary-by-direction.webp" width="1200" height="794" loading="lazy" alt="VDF summary by vehicle class and direction"></div>
+        </article>
+
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>Axle load spectrum (IRC:37 cl. 4.4.5)</h3>
+            <ul class="features">
+              <li>10 / 20 / 30 kN load classes for single, tandem and tridem axles</li>
+              <li>By direction, for CTB fatigue (IRC:37) and rigid pavements (IRC:58)</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/axle-load-analysis/axle-load-spectrum-irc37.webp" width="1200" height="794" loading="lazy" alt="Axle load spectrum in 10, 20 and 30 kN classes"></div>
+        </article>
+
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>Data checks to IRC:37 and IRC:SP:19</h3>
+            <ul class="features">
+              <li>24 h per direction, Table 4.1 sample size, random loaded / empty sampling, vehicles of 3 t and more</li>
+              <li>Legal axle loads (MoRTH S.O. 3467(E)): 7.5 t, 11.5 t, tandem 21 t, tridem 27 t</li>
+              <li>Directional VDF, outliers, missing or duplicate records, calibration and toll / weighbridge validation</li>
+              <li>Reports: Excel with live formulas, PDF / HTML and CSV</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/axle-load-analysis/irc-data-checks-axle-load-survey.webp" width="1200" height="794" loading="lazy" alt="IRC data checks for the axle load survey"></div>
+        </article>
+      </div>
+
+      <div class="validation raised">
+        <h3>Checked against a survey workbook</h3>
+        <ul class="features">
+          <li>On a 367-vehicle survey, all ten class-and-direction VDFs, the averages and the sample, loaded and empty counts match the workbook (largest difference 7e-15)</li>
+          <li>Excel export: the formulas recalculate in Excel to the same VDFs</li>
+        </ul>
+        <p class="note"><b>Engineering aid.</b> The engineer is responsible for the survey data and the adopted VDF.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="section">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>Axle load survey questions</h2>
+      </div>
+      <div class="faq">
+        <details class="raised">
+          <summary>How is the VDF calculated from an axle load survey?</summary>
+          <p>Each vehicle's axles are grouped as single axle with single wheels (65 kN), single axle with dual wheels (80 kN), tandem (148 kN) or tridem (224 kN). The equivalency factor of each group is (load / standard load)<sup>4</sup>, as in IRC:37-2018 Eq 4.1 to 4.4, and the vehicle VDF is their sum. The class VDF is the mean of all weighed vehicles of the class, loaded and empty, worked out for each direction.</p>
+        </details>
+        <details class="raised">
+          <summary>Can I use wheel loads from weigh pads?</summary>
+          <p>Yes. Loads can be entered as wheel load on one side in kg (axle load = 2 × wheel load), axle load in kg or tonnes, or kN. <b>Import Excel</b> reads a survey workbook with Direction, Sl No, Vehicle Type, Commodity and front and rear axle loads, plus its AADT table and adopted VDF.</p>
+        </details>
+        <details class="raised">
+          <summary>Which data checks does it run?</summary>
+          <p>Survey duration of at least 24 hours per direction, both directions surveyed, directional VDF difference, sample size against IRC:37 Table 4.1, sample larger than AADT, loaded / empty bias, vehicles under 3 t, axle configuration, missing or duplicate records, axle groups above the legal limits of MoRTH S.O. 3467(E), "Empty" vehicles that are overloaded, outliers, small samples, adopted VDF with a reason, the Table 4.2 indicative VDF, and weigh pad calibration and toll / weighbridge validation (IRC:SP:19 cl. 6.8.4). Checks that come from good practice rather than a clause are marked as such.</p>
+        </details>
+        <details class="raised">
+          <summary>Has Axle Load Analysis been checked?</summary>
+          <p>Yes. On a 367-vehicle survey workbook, all ten class-and-direction VDFs, the averages and the sample, loaded and empty counts match the workbook (largest difference 7e-15). The Excel export recalculates in Excel to the same values. It is an engineering aid: the engineer is responsible for the survey data and the adopted VDF.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ INSTALL + RELATED ============ -->
+    <section id="install" class="section">
+      <div class="section-head">
+        <p class="kicker">Install</p>
+        <h2>Download &amp; run</h2>
+        <p class="section-lead">Axle Load Analysis is a single .exe that uses the .NET Framework 4 built into Windows 10 and 11. There's no installer.</p>
+      </div>
+      <ol class="steps">
+        <li class="step raised"><span class="step-num inset">1</span><h3>Download</h3><p>Click <b>Download for Windows</b>. If your browser flags the new file, choose <b>Keep</b>.</p></li>
+        <li class="step raised"><span class="step-num inset">2</span><h3>Open it</h3><p>On <b>“Windows protected your PC”</b>, click <b>More info → Run anyway</b>.</p></li>
+        <li class="step raised"><span class="step-num inset">3</span><h3>Try the sample</h3><p>Press <b>Sample</b> to load a made-up survey, or <b>Import Excel</b> for your own.</p></li>
+      </ol>
+      <p class="tip inset">Step-by-step help for Chrome, Edge and SmartScreen warnings: <a href="/#install">Download &amp; install guide</a>.</p>
+
+      <a class="related raised" href="/traffic-analysis/">
+        <img class="app-icon" src="/assets/traffic-analysis-icon.png" width="64" height="64" alt="">
+        <span>
+          <span class="kicker">Next step: design traffic</span>
+          <span class="tile-name">Traffic Analysis — TVC, TMC, OD and design msa</span>
+          <span class="tile-desc">Traffic counts, growth and design traffic in msa per IRC:37, with export to PavePress.</span>
+        </span>
+        <span class="tile-go">View <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
+      </a>
+      <a class="related raised" href="/#pavepress">
+        <img class="app-icon" src="/assets/pavepress-icon.png" width="64" height="64" alt="">
+        <span>
+          <span class="kicker">Then: pavement design</span>
+          <span class="tile-name">PavePress — IRC:37-2018 flexible pavement design</span>
+          <span class="tile-desc">Design the pavement with the VDF and msa, with built-in IITPAVE-style analysis.</span>
+        </span>
+        <span class="tile-go">View <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><a href="/">App Press Store</a> · Free Windows apps, ready in one press</p>
+    <p class="muted">Axle Load Analysis is an independent tool and is not affiliated with IRC or MoRTH.</p>
+  </footer>
+
+  <nav class="dock raised" aria-label="Sections">
+    <span class="dock-indicator inset" aria-hidden="true"></span>
+    <a class="dock-item is-active" href="#overview" data-section="overview">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg>
+      <span>Overview</span>
+    </a>
+    <a class="dock-item" href="#features" data-section="features">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>
+      <span>Features</span>
+    </a>
+    <a class="dock-fab" href="/downloads/Axle-Load-Analysis.exe" download="Axle-Load-Analysis.exe" aria-label="Download Axle Load Analysis">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+    </a>
+    <a class="dock-item" href="#faq" data-section="faq">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.4M12 16.5h.01"/></svg>
+      <span>FAQ</span>
+    </a>
+    <a class="dock-item" href="#install" data-section="install">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h10M9 12h10M9 18h10M5 6h.01M5 12h.01M5 18h.01"/></svg>
+      <span>Install</span>
+    </a>
+  </nav>
+
+  <script src="/app.js"></script>
+</body>
+</html>
