@@ -43,7 +43,7 @@
         "applicationSubCategory": "Pavement structural evaluation",
         "operatingSystem": "Windows",
         "softwareVersion": "2.0",
-        "fileSize": "502KB",
+        "fileSize": "566KB",
         "downloadUrl": "https://apppress-store.github.io/downloads/FWD-Reverse-Calculation.exe",
         "image": "https://apppress-store.github.io/assets/fwd-reverse-calculation-icon.png",
         "screenshot": [
@@ -71,9 +71,9 @@
           { "@type": "Question", "name": "Are the results an original FWD run?",
             "acceptedAnswer": { "@type": "Answer", "text": "No. This is only a reverse calculation. Calculated moduli, deflections and drops are estimates, not field readings. Never use them as survey data, or to replace or fill gaps in an original file. The final overlay needs real FWD results." } },
           { "@type": "Question", "name": "Does it generate deflection readings?",
-            "acceptedAnswer": { "@type": "Answer", "text": "It does not make readings or .fwd files. Section 1 can calculate simulated drops for planning. They can be saved only as CSV files, with \"not an original FWD run\" on every row. The three drops at a point are in exact proportion, so copied-drop checks can spot them. The air temperature in those files is an assumed value that no calculation uses. Section 2 writes no deflections for stations, and the reading columns in its field checklist are blank." } },
+            "acceptedAnswer": { "@type": "Answer", "text": "It does not make readings or .fwd files. Section 1 can calculate simulated drops for planning. They can be saved only as CSV files, with \"not an original FWD run\" on every row. The simulated drops include drop-to-drop variation, so copied-drop checks may not recognise them: keep them apart from survey data. The air temperature in those files is an assumed value that no calculation uses. Section 2 writes no deflections for stations, and the reading columns in its field checklist are blank." } },
           { "@type": "Question", "name": "How are moduli estimated without FWD files?",
-            "acceptedAnswer": { "@type": "Answer", "text": "The subgrade modulus comes from the CBR, up to 100 MPa, and the granular modulus from its thickness (IRC:37-2018). 100 MPa is also tried for the granular layer if the formula gives more. Seven bituminous moduli across the IRC:115 Appendix III.8.4 range are tried. The result shows whether the proposed overlay passes, fails or is mixed across these cases. The proposed overlay never changes the moduli." } },
+            "acceptedAnswer": { "@type": "Answer", "text": "The subgrade modulus comes from the CBR, up to 100 MPa, and the granular modulus from its thickness (IRC:37-2018). 100 MPa is also tried for the granular layer if the formula gives more. Seven bituminous moduli across the IRC:115 Appendix III.8.4 range are tried. The result shows whether the proposed overlay passes, fails or is mixed across these cases. You can also enter your own range for each modulus, and a table shows how low and high moduli change the overlay thickness." } },
           { "@type": "Question", "name": "What does the original file check do?",
             "acceptedAnswer": { "@type": "Answer", "text": "It reads KUAB .fwd files without changing them and runs file, coverage and IRC:115 checks. The result is Not ready, On hold or Can be taken for analysis. It also calculates moduli and the overlay from the measured deflections when there is enough valid data. It cannot prove that a file is genuine, so an engineer must review the files. The comparison with the planning estimate is for information only and never changes the file check result." } },
           { "@type": "Question", "name": "How is the new bituminous modulus selected?",
@@ -144,7 +144,7 @@
           <div class="cta-row">
             <a class="btn btn-amber" href="/downloads/FWD-Reverse-Calculation.exe" download="FWD-Reverse-Calculation.exe">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-              Download for Windows <small>502 KB · .exe</small>
+              Download for Windows <small>566 KB · .exe</small>
             </a>
             <a class="btn btn-soft" href="#features">See what it does</a>
           </div>
@@ -155,7 +155,7 @@
           </ul>
           <details class="hash">
             <summary>Verify the download (SHA-256)</summary>
-            <code class="inset">5B4905B622CBACA4CB906E22386F9EEBCF7AD8EB3C7CB3DD931F210EA5EEDAFF</code>
+            <code class="inset">30685B993113BD346726D7785D63EAABFBC98DA0498F111DA05D82A2DAA3C79C</code>
             <p>In PowerShell: <code>Get-FileHash "FWD-Reverse-Calculation.exe"</code></p>
           </details>
         </div>
@@ -281,11 +281,11 @@
         </details>
         <details class="raised">
           <summary>Does it generate deflection readings?</summary>
-          <p>It does not make readings or .fwd files. Section 1 can calculate simulated drops for planning. They can be saved only as CSV files, with "not an original FWD run" on every row. The three drops at a point are in exact proportion, so copied-drop checks can spot them. The air temperature in those files is an assumed value that no calculation uses. Section 2 writes no deflections for stations, and the reading columns in its field checklist are blank.</p>
+          <p>It does not make readings or .fwd files. Section 1 can calculate simulated drops for planning. They can be saved only as CSV files, with "not an original FWD run" on every row. The simulated drops include drop-to-drop variation, so copied-drop checks may not recognise them: keep them apart from survey data. The air temperature in those files is an assumed value that no calculation uses. Section 2 writes no deflections for stations, and the reading columns in its field checklist are blank.</p>
         </details>
         <details class="raised">
           <summary>How are moduli estimated without FWD files?</summary>
-          <p>The subgrade modulus comes from the CBR, up to 100 MPa, and the granular modulus from its thickness (IRC:37-2018). 100 MPa is also tried for the granular layer if the formula gives more. Seven bituminous moduli across the IRC:115 Appendix III.8.4 range are tried. The result shows whether the proposed overlay passes, fails or is mixed across these cases. The proposed overlay never changes the moduli.</p>
+          <p>The subgrade modulus comes from the CBR, up to 100 MPa, and the granular modulus from its thickness (IRC:37-2018). 100 MPa is also tried for the granular layer if the formula gives more. Seven bituminous moduli across the IRC:115 Appendix III.8.4 range are tried. The result shows whether the proposed overlay passes, fails or is mixed across these cases. You can also enter your own range for each modulus, and a table shows how low and high moduli change the overlay thickness.</p>
         </details>
         <details class="raised">
           <summary>What does the original file check do?</summary>
