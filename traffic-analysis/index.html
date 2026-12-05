@@ -42,8 +42,8 @@
         "applicationCategory": "EngineeringApplication",
         "applicationSubCategory": "Traffic engineering",
         "operatingSystem": "Windows",
-        "softwareVersion": "1.0",
-        "fileSize": "707KB",
+        "softwareVersion": "1.1",
+        "fileSize": "722KB",
         "downloadUrl": "https://apppress-store.github.io/downloads/Traffic-Analysis.exe",
         "image": "https://apppress-store.github.io/assets/traffic-analysis-icon.png",
         "screenshot": [
@@ -73,8 +73,8 @@
             "acceptedAnswer": { "@type": "Answer", "text": "Any number of arms, with layout templates for 3-arm T and Y, 4-arm cross, 5-arm and 6-arm junctions. Turns are worked out from the arm bearings. It finds the peak hour, projects it to the design year, draws the junction flow diagram, and checks IRC:93 signal warrants 1 and 2, IRC:65 roundabout entry capacity with v/c, delay and level of service, and SP:41 lane needs." } },
           { "@type": "Question", "name": "How is the VDF calculated from an axle load survey?",
             "acceptedAnswer": { "@type": "Answer", "text": "Enter wheel or axle loads per vehicle. The vehicle damage factor is worked out by class and direction with IRC:37-2018 Eq 4.1 to 4.4, then weighted by CVPD. The app also builds the axle load spectrum, checks the sample size against Table 4.1, and shows the indicative VDF from Table 4.2 for comparison." } },
-          { "@type": "Question", "name": "How is the design traffic in msa calculated, and can it go to PavePress?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Design traffic follows IRC:37-2018 Eq 4.5 and 4.6, using the CVPD, growth rate, design period, lane distribution factor and VDF from the surveys. It can be exported as a .pave file that opens in PavePress, the free IRC:37 pavement design app, and gives the same msa there." } },
+          { "@type": "Question", "name": "How is the design traffic in msa calculated, and can it go to Pavement Design?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Design traffic follows IRC:37-2018 Eq 4.5 and 4.6, using the CVPD, growth rate, design period, lane distribution factor and VDF from the surveys. It can be exported as a .pave file that opens in Pavement Design, the free IRC:37 pavement design app, and gives the same msa there." } },
           { "@type": "Question", "name": "How is an OD survey expanded?",
             "acceptedAnswer": { "@type": "Answer", "text": "Interviews are coded to zones (with aliases for spelling variants), then each sample is expanded by the factor count / samples for its station, direction and vehicle class, using the counts from the TVC. The expanded trips are split into internal–internal, internal–external, external–internal and through (external–external) traffic, with a trip-length distribution, OD-weighted growth and a desire-line diagram." } },
           { "@type": "Question", "name": "Which PCU factors are used for PCU conversion?",
@@ -138,18 +138,18 @@
           <div class="cta-row">
             <a class="btn btn-amber" href="/downloads/Traffic-Analysis.exe" download="Traffic-Analysis.exe">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-              Download for Windows <small>707 KB · .exe</small>
+              Download for Windows <small>722 KB · .exe</small>
             </a>
             <a class="btn btn-soft" href="#features">See what it does</a>
           </div>
           <ul class="facts">
-            <li class="inset-pill">v1.0</li>
+            <li class="inset-pill">v1.1</li>
             <li class="inset-pill">Single .exe · no install</li>
             <li class="inset-pill">Light &amp; dark</li>
           </ul>
           <details class="hash">
             <summary>Verify the download (SHA-256)</summary>
-            <code class="inset">83288AA7AE7F8970083180169E23D4DDF85C194689D5E10C8E330573AEC8DD29</code>
+            <code class="inset">608C434B6DC83C440A5087B58DE211E0D6674B797C920A9008BF20CB2D0E4593</code>
             <p>In PowerShell: <code>Get-FileHash "Traffic-Analysis.exe"</code></p>
           </details>
         </div>
@@ -253,13 +253,13 @@
 
         <article class="feature-row raised">
           <div class="feature-text">
-            <h3>Design traffic in msa (IRC:37), straight into PavePress</h3>
+            <h3>Design traffic in msa (IRC:37), straight into Pavement Design</h3>
             <ul class="features">
               <li>IRC:37 Eq 4.5–4.6 with lane distribution factors</li>
-              <li>Exports a <code>.pave</code> file that opens in <a href="/#pavepress">PavePress</a> with the same msa</li>
+              <li>Exports a <code>.pave</code> file that opens in <a href="/#pavepress">Pavement Design</a> with the same msa</li>
             </ul>
           </div>
-          <div class="shot-well inset"><img src="/assets/traffic-analysis/design-traffic-msa-pavepress.webp" width="1200" height="794" loading="lazy" alt="Design traffic in msa per IRC:37 with export to PavePress"></div>
+          <div class="shot-well inset"><img src="/assets/traffic-analysis/design-traffic-msa-pavepress.webp" width="1200" height="794" loading="lazy" alt="Design traffic in msa per IRC:37 with export to Pavement Design"></div>
         </article>
 
         <article class="feature-row raised">
@@ -305,8 +305,8 @@
           <p>Enter wheel or axle loads per vehicle. The vehicle damage factor is worked out by class and direction with IRC:37-2018 Eq 4.1 to 4.4, then weighted by CVPD. The app also builds the axle load spectrum, checks the sample size against Table 4.1, and shows the indicative VDF from Table 4.2 for comparison.</p>
         </details>
         <details class="raised">
-          <summary>How is the design traffic in msa calculated, and can it go to PavePress?</summary>
-          <p>Design traffic follows IRC:37-2018 Eq 4.5 and 4.6, using the CVPD, growth rate, design period, lane distribution factor and VDF from the surveys. It can be exported as a .pave file that opens in <a href="/#pavepress">PavePress</a>, the free IRC:37 pavement design app, and gives the same msa there.</p>
+          <summary>How is the design traffic in msa calculated, and can it go to Pavement Design?</summary>
+          <p>Design traffic follows IRC:37-2018 Eq 4.5 and 4.6, using the CVPD, growth rate, design period, lane distribution factor and VDF from the surveys. It can be exported as a .pave file that opens in <a href="/#pavepress">Pavement Design</a>, the free IRC:37 pavement design app, and gives the same msa there.</p>
         </details>
         <details class="raised">
           <summary>How is an OD survey expanded?</summary>
@@ -345,7 +345,7 @@
         <img class="app-icon" src="/assets/pavepress-icon.png" width="64" height="64" alt="">
         <span>
           <span class="kicker">Next step: pavement design</span>
-          <span class="tile-name">PavePress — IRC:37-2018 flexible pavement design</span>
+          <span class="tile-name">Pavement Design — IRC:37-2018 flexible pavement design</span>
           <span class="tile-desc">Open the exported .pave file to design the pavement for the same msa, with built-in IITPAVE-style analysis.</span>
         </span>
         <span class="tile-go">View <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
@@ -372,7 +372,7 @@
         <img class="app-icon" src="/assets/deflectpress-icon.png" width="64" height="64" alt="">
         <span>
           <span class="kicker">Also from App Press Store</span>
-          <span class="tile-name">DeflectPress — FWD analysis and IRC:115 overlay design</span>
+          <span class="tile-name">FWD Analysis — FWD analysis and IRC:115 overlay design</span>
           <span class="tile-desc">Falling weight deflectometer back calculation, remaining life and overlay design for existing roads.</span>
         </span>
         <span class="tile-go">View <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>

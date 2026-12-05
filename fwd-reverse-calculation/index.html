@@ -42,8 +42,8 @@
         "applicationCategory": "EngineeringApplication",
         "applicationSubCategory": "Pavement structural evaluation",
         "operatingSystem": "Windows",
-        "softwareVersion": "2.0",
-        "fileSize": "566KB",
+        "softwareVersion": "2.1",
+        "fileSize": "589KB",
         "downloadUrl": "https://apppress-store.github.io/downloads/FWD-Reverse-Calculation.exe",
         "image": "https://apppress-store.github.io/assets/fwd-reverse-calculation-icon.png",
         "screenshot": [
@@ -67,7 +67,7 @@
         "@id": "https://apppress-store.github.io/fwd-reverse-calculation/#faq",
         "mainEntity": [
           { "@type": "Question", "name": "What does FWD Reverse Calculation do?",
-            "acceptedAnswer": { "@type": "Answer", "text": "It has two separate sections. Section 1 estimates layer moduli without FWD files, checks a proposed overlay as a planning estimate, and checks original KUAB .fwd files. Section 2 finds the deflection band that leads to a design overlay, plans the FWD survey and checks the real survey. Both use the DeflectPress analysis to IRC:115-2014." } },
+            "acceptedAnswer": { "@type": "Answer", "text": "It has two separate sections. Section 1 estimates layer moduli without FWD files, checks a proposed overlay as a planning estimate, and checks original KUAB .fwd files. Section 2 finds the deflection band that leads to a design overlay, plans the FWD survey and checks the real survey. Both use the FWD Analysis method to IRC:115-2014." } },
           { "@type": "Question", "name": "Are the results an original FWD run?",
             "acceptedAnswer": { "@type": "Answer", "text": "No. This is only a reverse calculation. Calculated moduli, deflections and drops are estimates, not field readings. Never use them as survey data, or to replace or fill gaps in an original file. The final overlay needs real FWD results." } },
           { "@type": "Question", "name": "Does it generate deflection readings?",
@@ -79,7 +79,7 @@
           { "@type": "Question", "name": "How is the new bituminous modulus selected?",
             "acceptedAnswer": { "@type": "Answer", "text": "In section 1, Auto uses the road category and design msa (IRC:37-2018 Tables 9.1 and 9.2, at 35 °C). It uses VG40 and 3000 MPa for expressways, national highways and roads of 20 msa or more. For other roads it uses VG30 and 2000 MPa. These values are upper limits: if the mix test result is lower, enter it as a custom value. Overlay thickness does not set the modulus." } },
           { "@type": "Question", "name": "How is the target deflection worked out?",
-            "acceptedAnswer": { "@type": "Answer", "text": "In section 2, the subgrade modulus comes from the CBR and the granular modulus from its thickness (IRC:37-2018). The bituminous modulus starts in the middle of the IRC:115 Appendix III.8.4 range. All three are scaled together until the analysis gives exactly the design overlay. Each target bowl is then run through the DeflectPress engine as a check." } },
+            "acceptedAnswer": { "@type": "Answer", "text": "In section 2, the subgrade modulus comes from the CBR and the granular modulus from its thickness (IRC:37-2018). The bituminous modulus starts in the middle of the IRC:115 Appendix III.8.4 range. All three are scaled together until the analysis gives exactly the design overlay. Each target bowl is then run through the FWD Analysis engine as a check." } },
           { "@type": "Question", "name": "What test spacing does it use?",
             "acceptedAnswer": { "@type": "Answer", "text": "Both sections use IRC:115-2014 Table 2. Section 1 multiplies the Table 2 value by the section length in km (Note 1). Section 2 does not, but it may add points for the Eq 1 minimum. Their spacing can therefore be different." } },
           { "@type": "Question", "name": "Can it allow for milling?",
@@ -139,23 +139,23 @@
             <p class="eyebrow inset-pill"><span class="dot"></span> Free · Windows · IRC:115-2014</p>
           </div>
           <h1>FWD Reverse Calculation: <span class="amber-text">overlay planning</span> and FWD file checks to IRC:115</h1>
-          <p class="lead">Free Windows software to check a proposed overlay <b>before the FWD survey</b>, plan the survey, and check <b>original KUAB .fwd files</b>, using the DeflectPress analysis to <b>IRC:115-2014</b>. It replaces FWD Target.</p>
+          <p class="lead">Free Windows software to check a proposed overlay <b>before the FWD survey</b>, plan the survey, and check <b>original KUAB .fwd files</b>, using the FWD Analysis method to <b>IRC:115-2014</b>. It replaces FWD Target.</p>
           <p class="tip inset" style="margin-bottom:24px"><b>This is only a reverse calculation, not an original FWD run.</b> Calculated moduli, deflections and drops are estimates, not field readings. Never use them as survey data, or to replace or fill gaps in an original file.</p>
           <div class="cta-row">
             <a class="btn btn-amber" href="/downloads/FWD-Reverse-Calculation.exe" download="FWD-Reverse-Calculation.exe">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-              Download for Windows <small>566 KB · .exe</small>
+              Download for Windows <small>589 KB · .exe</small>
             </a>
             <a class="btn btn-soft" href="#features">See what it does</a>
           </div>
           <ul class="facts">
-            <li class="inset-pill">v2.0</li>
+            <li class="inset-pill">v2.1</li>
             <li class="inset-pill">Single .exe · no install</li>
             <li class="inset-pill">Light &amp; dark</li>
           </ul>
           <details class="hash">
             <summary>Verify the download (SHA-256)</summary>
-            <code class="inset">30685B993113BD346726D7785D63EAABFBC98DA0498F111DA05D82A2DAA3C79C</code>
+            <code class="inset">0212574C6BA58BC7ED6B1E87D5DA65651671F6A672DA3279293E2486CA0D758B</code>
             <p>In PowerShell: <code>Get-FileHash "FWD-Reverse-Calculation.exe"</code></p>
           </details>
         </div>
@@ -233,7 +233,7 @@
             <ul class="features">
               <li>The layer moduli and deflection band that lead to the design overlay</li>
               <li>Expected D0–D1200 bowl band at 40 kN for the survey temperature and season, remaining life, and strains after the overlay</li>
-              <li>Each target bowl is run back through the DeflectPress engine as a check</li>
+              <li>Each target bowl is run back through the FWD Analysis engine as a check</li>
             </ul>
           </div>
           <div class="shot-well inset"><img src="/assets/fwd-reverse-calculation/fwd-reverse-calculation-targets.webp" width="1200" height="767" loading="lazy" alt="Target deflection bowl band and overlay against characteristic deflection"></div>
@@ -245,7 +245,7 @@
             <ul class="features">
               <li>Table 2 spacing, staggered LHS and RHS points, and the Eq 1 minimum number of points</li>
               <li>Excel field checklist with blank reading columns</li>
-              <li>Compares a real survey (KUAB .fwd files or a DeflectPress project) with the target band</li>
+              <li>Compares a real survey (KUAB .fwd files or an FWD Analysis project) with the target band</li>
               <li>Word report and Excel workbook</li>
             </ul>
           </div>
@@ -273,7 +273,7 @@
       <div class="faq">
         <details class="raised">
           <summary>What does FWD Reverse Calculation do?</summary>
-          <p>It has two separate sections. Section 1 estimates layer moduli without FWD files, checks a proposed overlay as a planning estimate, and checks original KUAB .fwd files. Section 2 finds the deflection band that leads to a design overlay, plans the FWD survey and checks the real survey. Both use the DeflectPress analysis to IRC:115-2014.</p>
+          <p>It has two separate sections. Section 1 estimates layer moduli without FWD files, checks a proposed overlay as a planning estimate, and checks original KUAB .fwd files. Section 2 finds the deflection band that leads to a design overlay, plans the FWD survey and checks the real survey. Both use the FWD Analysis method to IRC:115-2014.</p>
         </details>
         <details class="raised">
           <summary>Are the results an original FWD run?</summary>
@@ -297,7 +297,7 @@
         </details>
         <details class="raised">
           <summary>How is the target deflection worked out?</summary>
-          <p>In section 2, the subgrade modulus comes from the CBR and the granular modulus from its thickness (IRC:37-2018). The bituminous modulus starts in the middle of the IRC:115 Appendix III.8.4 range. All three are scaled together until the analysis gives exactly the design overlay. Each target bowl is then run through the DeflectPress engine as a check.</p>
+          <p>In section 2, the subgrade modulus comes from the CBR and the granular modulus from its thickness (IRC:37-2018). The bituminous modulus starts in the middle of the IRC:115 Appendix III.8.4 range. All three are scaled together until the analysis gives exactly the design overlay. Each target bowl is then run through the FWD Analysis engine as a check.</p>
         </details>
         <details class="raised">
           <summary>What test spacing does it use?</summary>
@@ -336,7 +336,7 @@
         <img class="app-icon" src="/assets/deflectpress-icon.png" width="64" height="64" alt="">
         <span>
           <span class="kicker">After the survey</span>
-          <span class="tile-name">DeflectPress — FWD analysis software (IRC:115)</span>
+          <span class="tile-name">FWD Analysis — falling weight deflectometer software (IRC:115)</span>
           <span class="tile-desc">Falling weight deflectometer back calculation, homogeneous sections, remaining life and IRC:115 overlay design, with the FWD report in Word.</span>
         </span>
         <span class="tile-go">View <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
