@@ -42,8 +42,8 @@
         "applicationCategory": "EngineeringApplication",
         "applicationSubCategory": "Pavement structural evaluation",
         "operatingSystem": "Windows",
-        "softwareVersion": "2.0",
-        "fileSize": "819KB",
+        "softwareVersion": "2.1",
+        "fileSize": "863KB",
         "downloadUrl": "https://apppress-store.github.io/downloads/FWD-Analysis.exe",
         "image": "https://apppress-store.github.io/assets/deflectpress-icon.png",
         "screenshot": [
@@ -170,18 +170,18 @@
           <div class="cta-row">
             <a class="btn btn-amber" href="/downloads/FWD-Analysis.exe" download="FWD-Analysis.exe">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-              Download for Windows <small>819 KB · .exe</small>
+              Download for Windows <small>863 KB · .exe</small>
             </a>
             <a class="btn btn-soft" href="#features">See what it does</a>
           </div>
           <ul class="facts">
-            <li class="inset-pill">v2.0</li>
+            <li class="inset-pill">v2.1</li>
             <li class="inset-pill">Single .exe · no install</li>
             <li class="inset-pill">Light &amp; dark</li>
           </ul>
           <details class="hash">
             <summary>Verify the download (SHA-256)</summary>
-            <code class="inset">5620F689C687C2DA608A5A530A02517D8EE828C89A02EBB21D8AF8E7D4B794AA</code>
+            <code class="inset">51F448C0B7F69662C535396A1018A0622867565B0F0E74C54D2EFBC85686AB84</code>
             <p>In PowerShell: <code>Get-FileHash "FWD-Analysis.exe"</code></p>
           </details>
         </div>
@@ -206,6 +206,8 @@
             <h3>Import FWD data and check every deflection basin</h3>
             <ul class="features">
               <li>KUAB <code>.fwd</code> files, or a table pasted from Excel</li>
+              <li><b>New in v2.1: Link project</b> (<kbd>Ctrl</kbd> + <kbd>L</kbd>): Pavement Design, FWD Analysis, Traffic Analysis and Axle Load Analysis share one project link file (.apj), so project details, traffic, VDF / axle load spectrum, FWD existing sections and the pavement proposal are entered once and offered to the other apps with a tick-list preview</li>
+              <li><b>Fixed in v2.1:</b> saved .dfp projects reopen again (a file header bug stopped them opening)</li>
               <li><b>New in v1.7:</b> <b>paste FWD data from Excel with column mapping</b>: a paste window shows the table and lets you pick what each column is (chainage, drop no., load, D0–D8, air / pavement temperature, lat, long, alt, time, comment); common headings are detected, and raw KUAB .fwd lines (J / D / C records) can be pasted too</li>
               <li>Checks that the deflection basin falls with distance, load is 40 ± 4 kN, sensor capacity, at least 10 µm at 1.2 m, and pavement temperature ≤ 45 °C</li>
               <li>Deflections normalised to 40 kN; excluded points keep their reason, and any value you correct by hand is marked, listed and can be restored</li>
