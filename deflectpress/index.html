@@ -42,8 +42,8 @@
         "applicationCategory": "EngineeringApplication",
         "applicationSubCategory": "Pavement structural evaluation",
         "operatingSystem": "Windows",
-        "softwareVersion": "2.1",
-        "fileSize": "863KB",
+        "softwareVersion": "2.2",
+        "fileSize": "890KB",
         "downloadUrl": "https://apppress-store.github.io/downloads/FWD-Analysis.exe",
         "image": "https://apppress-store.github.io/assets/deflectpress-icon.png",
         "screenshot": [
@@ -170,18 +170,18 @@
           <div class="cta-row">
             <a class="btn btn-amber" href="/downloads/FWD-Analysis.exe" download="FWD-Analysis.exe">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-              Download for Windows <small>863 KB · .exe</small>
+              Download for Windows <small>890 KB · .exe</small>
             </a>
             <a class="btn btn-soft" href="#features">See what it does</a>
           </div>
           <ul class="facts">
-            <li class="inset-pill">v2.1</li>
+            <li class="inset-pill">v2.2</li>
             <li class="inset-pill">Single .exe · no install</li>
             <li class="inset-pill">Light &amp; dark</li>
           </ul>
           <details class="hash">
             <summary>Verify the download (SHA-256)</summary>
-            <code class="inset">51F448C0B7F69662C535396A1018A0622867565B0F0E74C54D2EFBC85686AB84</code>
+            <code class="inset">4AE89A8BAF609A29D68DAA69A2DE2618C1D78469A254D669005A6323DBCFFF82</code>
             <p>In PowerShell: <code>Get-FileHash "FWD-Analysis.exe"</code></p>
           </details>
         </div>
@@ -260,6 +260,9 @@
           <div class="feature-text">
             <h3>Homogeneous sections by cumulative difference</h3>
             <ul class="features">
+              <li><b>New in v2.2: stretches by chainage</b> on the Project page, each with its own carriageway and, optionally, its own traffic (msa, or CVPD direction 1 / 2 with VDF). By default every stretch uses the road's design msa; an option gives each stretch its own lane distribution factor (cl. 7.4.2)</li>
+              <li><b>New in v2.2:</b> sections break at every change of carriageway or traffic stretch; Table 2 spacing is checked per stretch; each section gets its own msa and overlay, with “Design traffic by stretch” tables in the app, HTML, Excel and Word reports</li>
+              <li><b>New in v2.2:</b> short sections (under 1 km, under 12 points or below the Eq 1 sample) are shown as an OK note instead of a CHECK; only sections under 0.3 km or with 1–2 points are flagged. Old projects give the same sections, life and overlays as before</li>
               <li>IRC:115 Eq 3 on SCI or D0, with automatic splits that keep at least 1 km and 12 points</li>
               <li>Or set breaks by hand, one section per carriageway side (LHS, RHS or both), or point-wise analysis</li>
               <li><b>New in v1.6.2:</b> <b>one section per carriageway, all lanes together</b>. The group is the carriageway side (LHS, RHS or BHS) and the lane goes in the Lane column; a lane word typed in the group (e.g. “LHS Inner”), in pasted data or in .fwd file names is moved to the lane, so inner and outer lanes are never split into separate homogeneous sections (IRC:115 cl. 5.4.2: the most distressed lane’s sample size applies to the whole carriageway). Spacing is still checked per lane against Table 2</li>
