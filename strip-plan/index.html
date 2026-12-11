@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strip Plan – DPR Strip Plan &amp; Bar Chart of Proposals Software</title>
+  <meta name="description" content="Free Windows software for highway DPR strip plans: imports the TCS schedule, TCS drawings (PDF, DWG, DXF), the structure list and a KML alignment, lets you edit every band and reach, and exports PDF (A1–A4) with a title block and a to-scale bar chart, plus Excel.">
+  <meta name="keywords" content="strip plan software, DPR strip plan, bar chart of proposals, TCS schedule, typical cross section, highway DPR drawings, widening and strengthening strip plan, CD structures list, culvert list, land use along alignment, KML alignment, service road, median, title block, A1 A2 A3 A4 PDF, Excel strip plan">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://apppress-store.github.io/strip-plan/">
+  <meta name="theme-color" content="#ECEEF2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2A2D33" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="App Press Store">
+  <meta property="og:url" content="https://apppress-store.github.io/strip-plan/">
+  <meta property="og:title" content="Strip Plan – DPR Strip Plan &amp; Bar Chart of Proposals Software">
+  <meta property="og:description" content="Free Windows software for highway DPR strip plans: TCS schedule, TCS drawings, structures and land use in; PDF (A1–A4) and Excel out.">
+  <meta property="og:image" content="https://apppress-store.github.io/assets/strip-plan/og-strip-plan.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Strip Plan sheet preview with bands by reach and title block">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Strip Plan – DPR Strip Plan &amp; Bar Chart of Proposals Software">
+  <meta name="twitter:description" content="Free Windows software for highway DPR strip plans and to-scale bar charts, with PDF and Excel export.">
+  <meta name="twitter:image" content="https://apppress-store.github.io/assets/strip-plan/og-strip-plan.png">
+
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/strip-plan-icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://apppress-store.github.io/strip-plan/#app",
+        "name": "Strip Plan",
+        "alternateName": ["DPR Strip Plan Software", "Bar Chart of Proposals Software"],
+        "url": "https://apppress-store.github.io/strip-plan/",
+        "description": "Free Windows software for highway DPR strip plans and bar charts of proposals. It imports the TCS schedule and structure list from Excel, TCS drawings from PDF, DWG or DXF, and land use along a KML alignment; every band and reach can be edited; it exports PDF on A1 to A4 with a title block and a to-scale bar chart, and Excel.",
+        "applicationCategory": "EngineeringApplication",
+        "applicationSubCategory": "Highway engineering",
+        "operatingSystem": "Windows",
+        "softwareVersion": "1.0",
+        "fileSize": "446KB",
+        "downloadUrl": "https://apppress-store.github.io/downloads/Strip-Plan.exe",
+        "image": "https://apppress-store.github.io/assets/strip-plan-icon.png",
+        "screenshot": [
+          "https://apppress-store.github.io/assets/strip-plan/strip-plan-bands-by-reach.webp",
+          "https://apppress-store.github.io/assets/strip-plan/strip-plan-project-import-inputs.webp",
+          "https://apppress-store.github.io/assets/strip-plan/tcs-types-cross-section.webp",
+          "https://apppress-store.github.io/assets/strip-plan/strip-plan-pdf-preview-title-block.webp"
+        ],
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "publisher": { "@type": "Organization", "name": "App Press Store", "url": "https://apppress-store.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "App Press Store", "item": "https://apppress-store.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Strip Plan", "item": "https://apppress-store.github.io/strip-plan/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://apppress-store.github.io/strip-plan/#faq",
+        "mainEntity": [
+          { "@type": "Question", "name": "What inputs does Strip Plan need?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A TCS schedule (From, To, Type of TCS) and a structure list from Excel, and the cross-section of each TCS type, typed once or read from the TCS drawing (PDF, DWG or DXF). Land use can be typed, or found along a KML centre line. Project details and crust can come from an AppPress project link file (.apj). One input workbook can also hold every input." } },
+          { "@type": "Question", "name": "Can it read DWG TCS drawings?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, when the free ODA File Converter is installed: the DWG is converted to DXF on a temporary copy. Without it, save the drawing as DXF or plot it to PDF. The PDF must contain real text; scanned PDFs or exploded SHX text cannot be read." } },
+          { "@type": "Question", "name": "Is the bar chart to scale?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The strip plan table is not to scale: each reach is a column. The bar chart that follows is to scale, at the finest standard scale that fits the sheet, and the scale is shown in the title block." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('apppress-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="App Press Store home">
+      <span class="logo raised" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><rect x="5" y="8" width="22" height="14" rx="3.5"/><path d="M16 22v4M11 27h10"/></svg>
+      </span>
+      <span class="brand-name">App Press <b>Store</b></span>
+    </a>
+    <div class="top-actions">
+      <a class="icon-btn" href="/#home" aria-label="Search all apps" title="Search all apps">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+      </a>
+      <button class="switch" id="themeSwitch" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
+        <span class="switch-label switch-off">Light</span>
+        <span class="switch-label switch-on">Dark</span>
+        <span class="switch-knob" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ OVERVIEW ============ -->
+    <section id="overview" class="section app-page">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">App Press Store</a><span aria-hidden="true">›</span><span>Strip Plan</span></nav>
+
+      <div class="hero">
+        <div>
+          <div class="app-top">
+            <img class="app-icon" src="/assets/strip-plan-icon.png" width="64" height="64" alt="Strip Plan DPR strip plan software icon">
+            <p class="eyebrow inset-pill"><span class="dot"></span> Free · Windows · Highway DPR</p>
+          </div>
+          <h1>Strip Plan: <span class="amber-text">DPR strip plan &amp; bar chart</span> of proposals</h1>
+          <p class="lead">Strip Plan is free Windows software for <b>highway DPR strip plans</b>. It builds the strip plan from the <b>TCS schedule</b>, the <b>TCS drawings</b>, the <b>structure list</b> and the land use along the road, lets you edit every band and reach, and prints it with a title block and a <b>to-scale bar chart</b>.</p>
+          <div class="cta-row">
+            <a class="btn btn-amber" href="/downloads/Strip-Plan.exe" download="Strip-Plan.exe">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+              Download for Windows <small>446 KB · .exe</small>
+            </a>
+            <a class="btn btn-soft" href="#features">See what it does</a>
+          </div>
+          <ul class="facts">
+            <li class="inset-pill">v1.0</li>
+            <li class="inset-pill">Single .exe · no install</li>
+            <li class="inset-pill">Light &amp; dark</li>
+          </ul>
+          <details class="hash">
+            <summary>Verify the download (SHA-256)</summary>
+            <code class="inset">57CCBB948BF24879ECAFC57E16AD2C50A440A8B2376CAF501EF05C41FBA1830F</code>
+            <p>In PowerShell: <code>Get-FileHash "Strip-Plan.exe"</code></p>
+          </details>
+        </div>
+        <div class="shot-well inset hero-shot">
+          <img class="shot-light" src="/assets/strip-plan/strip-plan-bands-by-reach.webp" width="1200" height="767" alt="Strip plan page: one column per reach, one row per cross-section band">
+          <img class="shot-dark" src="/assets/strip-plan/strip-plan-dark-mode.webp" width="1200" height="767" alt="Strip plan page in dark mode">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section id="features" class="section">
+      <div class="section-head">
+        <p class="kicker">Features</p>
+        <h2>From the TCS schedule to a printed strip plan</h2>
+        <p class="section-lead">Import what the project already has, check each reach, and print the strip plan and bar chart on the sheet size you need.</p>
+      </div>
+
+      <div class="feature-rows">
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>Import the inputs</h3>
+            <ul class="features">
+              <li>TCS schedule and structure list from Excel; PC, SC, BC, MNB, MJB, ROB, VUP and other abbreviations are understood</li>
+              <li>Project details and crust from an AppPress project link file (.apj), shared with Pavement Design and FWD Analysis</li>
+              <li>One input workbook can hold every input; a blank or filled copy is written from the app</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/strip-plan/strip-plan-project-import-inputs.webp" width="1200" height="767" loading="lazy" alt="Project page with the six import buttons and the title block fields"></div>
+        </article>
+
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>TCS types from the TCS drawing</h3>
+            <ul class="features">
+              <li>Reads the text of TCS drawings as PDF, DXF or DWG (DWG through the free ODA File Converter, when installed)</li>
+              <li>Drain, shoulder, widening, carriageway, median, footpath and service road bands with their widths and crust</li>
+              <li>Each TCS type is typed once and copied to every reach of that type</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/strip-plan/tcs-types-cross-section.webp" width="1200" height="767" loading="lazy" alt="TCS types page with the cross-section bands of each type"></div>
+        </article>
+
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>Every band and reach can be edited</h3>
+            <ul class="features">
+              <li>Split, join, add, delete and move reaches; merge cells down or across; colour cells; fill gaps with “No Improvement”</li>
+              <li>Varying existing road, medians and divided roads, service roads and footpaths, printed only where used</li>
+              <li>Undo and redo (<kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Y</kbd>); add, reorder or hide bands and edit the legend</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/strip-plan/rows-and-legend.webp" width="1200" height="767" loading="lazy" alt="Rows and legend page for bands and colours"></div>
+        </article>
+
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>CD structures and land use</h3>
+            <ul class="features">
+              <li>Structure list with existing and proposed type, span and proposal, placed in the reach it falls in</li>
+              <li>Villages, lakes and forests typed in, or found along a KML centre line from areas in the same file or OpenStreetMap (internet needed)</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/strip-plan/cd-structures-list.webp" width="1200" height="767" loading="lazy" alt="Structures page with the CD structure list"></div>
+        </article>
+
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>PDF and Excel output</h3>
+            <ul class="features">
+              <li>PDF on A1, A2, A3 or A4: the strip plan table, then a to-scale bar chart at the finest standard scale that fits</li>
+              <li>Title block with client, consultant, project, drawing no. and revision, scale, sheet n of m, chainage and date</li>
+              <li>Excel: strip plan with merged and coloured cells, bar chart, reaches with length formulas and a TCS summary</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/strip-plan/strip-plan-pdf-preview-title-block.webp" width="1200" height="767" loading="lazy" alt="Sheet preview of the strip plan with legend and title block"></div>
+        </article>
+      </div>
+
+      <div class="validation raised">
+        <h3>Good to know</h3>
+        <ul class="features">
+          <li>The TCS drawing reader needs real text in the drawing; scanned PDFs and exploded SHX text have nothing to read</li>
+          <li>Village extents found from OpenStreetMap points are approximate: check every land use reach</li>
+        </ul>
+        <p class="note"><b>Drawing aid.</b> The engineer is responsible for the proposals and for checking the strip plan before issue.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="section">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>Strip plan questions</h2>
+      </div>
+      <div class="faq">
+        <details class="raised">
+          <summary>What inputs does Strip Plan need?</summary>
+          <p>A TCS schedule (From, To, Type of TCS) and a structure list from Excel, and the cross-section of each TCS type, typed once or read from the TCS drawing (PDF, DWG or DXF). Land use can be typed, or found along a KML centre line. Project details and crust can come from an AppPress project link file (.apj). One input workbook can also hold every input.</p>
+        </details>
+        <details class="raised">
+          <summary>Can it read DWG TCS drawings?</summary>
+          <p>Yes, when the free ODA File Converter is installed: the DWG is converted to DXF on a temporary copy. Without it, save the drawing as DXF or plot it to PDF. The PDF must contain real text; scanned PDFs or exploded SHX text cannot be read.</p>
+        </details>
+        <details class="raised">
+          <summary>Is the bar chart to scale?</summary>
+          <p>The strip plan table is not to scale: each reach is a column. The bar chart that follows is to scale, at the finest standard scale that fits the sheet, and the scale is shown in the title block.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ INSTALL + RELATED ============ -->
+    <section id="install" class="section">
+      <div class="section-head">
+        <p class="kicker">Install</p>
+        <h2>Download &amp; run</h2>
+        <p class="section-lead">Strip Plan is a single .exe that uses the .NET Framework 4 built into Windows 10 and 11. There's no installer.</p>
+      </div>
+      <ol class="steps">
+        <li class="step raised"><span class="step-num inset">1</span><h3>Download</h3><p>Click <b>Download for Windows</b>. If your browser flags the new file, choose <b>Keep</b>.</p></li>
+        <li class="step raised"><span class="step-num inset">2</span><h3>Open it</h3><p>On <b>“Windows protected your PC”</b>, click <b>More info → Run anyway</b>.</p></li>
+        <li class="step raised"><span class="step-num inset">3</span><h3>Try the sample</h3><p>Press <b>Sample</b> to load a made-up road, or <b>Templates</b> for a blank input workbook.</p></li>
+      </ol>
+      <p class="tip inset">Step-by-step help for Chrome, Edge and SmartScreen warnings: <a href="/#install">Download &amp; install guide</a>.</p>
+
+      <a class="related raised" href="/#pavepress">
+        <img class="app-icon" src="/assets/pavepress-icon.png" width="64" height="64" alt="">
+        <span>
+          <span class="kicker">Crust for the strip plan</span>
+          <span class="tile-name">Pavement Design — IRC:37-2018 flexible pavement design</span>
+          <span class="tile-desc">Design the proposed crust; Link project passes it to Strip Plan.</span>
+        </span>
+        <span class="tile-go">View <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
+      </a>
+      <a class="related raised" href="/land-acquisition-calculator/">
+        <img class="app-icon" src="/assets/land-acquisition-calculator-icon.png" width="64" height="64" alt="">
+        <span>
+          <span class="kicker">Also for the DPR</span>
+          <span class="tile-name">LA Plan &amp; Cost Calculation App</span>
+          <span class="tile-desc">LA plan from the road plan DWG, land schedules and compensation.</span>
+        </span>
+        <span class="tile-go">View <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><a href="/">App Press Store</a> · Free Windows apps, ready in one press</p>
+    <p class="muted">Strip Plan is an independent tool. ODA File Converter is a separate free program from the Open Design Alliance and is not included.</p>
+  </footer>
+
+  <nav class="dock raised" aria-label="Sections">
+    <span class="dock-indicator inset" aria-hidden="true"></span>
+    <a class="dock-item is-active" href="#overview" data-section="overview">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg>
+      <span>Overview</span>
+    </a>
+    <a class="dock-item" href="#features" data-section="features">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>
+      <span>Features</span>
+    </a>
+    <a class="dock-fab" href="/downloads/Strip-Plan.exe" download="Strip-Plan.exe" aria-label="Download Strip Plan">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+    </a>
+    <a class="dock-item" href="#faq" data-section="faq">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.4M12 16.5h.01"/></svg>
+      <span>FAQ</span>
+    </a>
+    <a class="dock-item" href="#install" data-section="install">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h10M9 12h10M9 18h10M5 6h.01M5 12h.01M5 18h.01"/></svg>
+      <span>Install</span>
+    </a>
+  </nav>
+
+  <script src="/app.js"></script>
+</body>
+</html>

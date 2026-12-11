@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://apppress-store.github.io/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://apppress-store.github.io/assets/og-image.png</image:loc></image:image>
@@ -61,6 +61,19 @@
     <image:image><image:loc>https://apppress-store.github.io/assets/axle-load-analysis/axle-load-spectrum-irc37.webp</image:loc></image:image>
     <image:image><image:loc>https://apppress-store.github.io/assets/axle-load-analysis/irc-data-checks-axle-load-survey.webp</image:loc></image:image>
     <image:image><image:loc>https://apppress-store.github.io/assets/axle-load-analysis/axle-load-analysis-dark-mode.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://apppress-store.github.io/strip-plan/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://apppress-store.github.io/assets/strip-plan/strip-plan-bands-by-reach.webp</image:loc></image:image>
+    <image:image><image:loc>https://apppress-store.github.io/assets/strip-plan/strip-plan-project-import-inputs.webp</image:loc></image:image>
+    <image:image><image:loc>https://apppress-store.github.io/assets/strip-plan/tcs-types-cross-section.webp</image:loc></image:image>
+    <image:image><image:loc>https://apppress-store.github.io/assets/strip-plan/rows-and-legend.webp</image:loc></image:image>
+    <image:image><image:loc>https://apppress-store.github.io/assets/strip-plan/cd-structures-list.webp</image:loc></image:image>
+    <image:image><image:loc>https://apppress-store.github.io/assets/strip-plan/strip-plan-pdf-preview-title-block.webp</image:loc></image:image>
+    <image:image><image:loc>https://apppress-store.github.io/assets/strip-plan/strip-plan-dark-mode.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://apppress-store.github.io/score-the-alignments/</loc>
