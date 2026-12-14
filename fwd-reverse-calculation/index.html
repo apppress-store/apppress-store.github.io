@@ -42,8 +42,8 @@
         "applicationCategory": "EngineeringApplication",
         "applicationSubCategory": "Pavement structural evaluation",
         "operatingSystem": "Windows",
-        "softwareVersion": "2.4",
-        "fileSize": "660KB",
+        "softwareVersion": "2.5",
+        "fileSize": "748KB",
         "downloadUrl": "https://apppress-store.github.io/downloads/FWD-Reverse-Calculation.exe",
         "image": "https://apppress-store.github.io/assets/fwd-reverse-calculation-icon.png",
         "screenshot": [
@@ -67,11 +67,11 @@
         "@id": "https://apppress-store.github.io/fwd-reverse-calculation/#faq",
         "mainEntity": [
           { "@type": "Question", "name": "What does FWD Reverse Calculation do?",
-            "acceptedAnswer": { "@type": "Answer", "text": "It has two separate sections. Section 1 estimates layer moduli without FWD files, checks a proposed overlay as a planning estimate, and checks original KUAB .fwd files. Section 2 finds the deflection band that leads to a design overlay, plans the FWD survey and checks the real survey. Both use the FWD Analysis method to IRC:115-2014." } },
+            "acceptedAnswer": { "@type": "Answer", "text": "It has three sections. Section 1 estimates layer moduli without FWD files, checks a proposed overlay as a planning estimate, and checks original KUAB .fwd files. Section 2 extracts the XYZ of the test points from the alignment and topo drawings. Section 3 finds the deflection band that leads to a design overlay, plans the FWD survey and checks the real survey. Sections 1 and 3 use the FWD Analysis method to IRC:115-2014." } },
           { "@type": "Question", "name": "Are the results an original FWD run?",
             "acceptedAnswer": { "@type": "Answer", "text": "No. This is only a reverse calculation. Calculated moduli, deflections and drops are estimates, not field readings. Never use them as survey data, or to replace or fill gaps in an original file. The final overlay needs real FWD results." } },
           { "@type": "Question", "name": "Does it generate deflection readings?",
-            "acceptedAnswer": { "@type": "Answer", "text": "It does not make readings or .fwd files. Section 1 can calculate simulated drops for planning. They can be saved only as CSV files, with \"not an original FWD run\" on every row. The simulated drops include drop-to-drop variation, so copied-drop checks may not recognise them: keep them apart from survey data. The air temperature in those files is an assumed value that no calculation uses. Section 2 writes no deflections for stations, and the reading columns in its field checklist are blank." } },
+            "acceptedAnswer": { "@type": "Answer", "text": "It does not make readings or .fwd files. Section 1 can calculate simulated drops for planning. They can be saved only as CSV files, with \"not an original FWD run\" on every row. The simulated drops include drop-to-drop variation, so copied-drop checks may not recognise them: keep them apart from survey data. The air temperature in those files is an assumed value that no calculation uses. Section 3 writes no deflections for stations, and the reading columns in its field checklist are blank." } },
           { "@type": "Question", "name": "How are moduli estimated without FWD files?",
             "acceptedAnswer": { "@type": "Answer", "text": "The subgrade modulus comes from the CBR, up to 100 MPa, and the granular modulus from its thickness (IRC:37-2018). 100 MPa is also tried for the granular layer if the formula gives more. Seven bituminous moduli across the IRC:115 Appendix III.8.4 range are tried. The result shows whether the proposed overlay passes, fails or is mixed across these cases. You can also enter your own range for each modulus, and a table shows how low and high moduli change the overlay thickness." } },
           { "@type": "Question", "name": "What does the original file check do?",
@@ -79,15 +79,15 @@
           { "@type": "Question", "name": "How is the new bituminous modulus selected?",
             "acceptedAnswer": { "@type": "Answer", "text": "In section 1, Auto uses the road category and design msa (IRC:37-2018 Tables 9.1 and 9.2, at 35 °C). It uses VG40 and 3000 MPa for expressways, national highways and roads of 20 msa or more. For other roads it uses VG30 and 2000 MPa. These values are upper limits: if the mix test result is lower, enter it as a custom value. Overlay thickness does not set the modulus." } },
           { "@type": "Question", "name": "How is the target deflection worked out?",
-            "acceptedAnswer": { "@type": "Answer", "text": "In section 2, the subgrade modulus comes from the CBR and the granular modulus from its thickness (IRC:37-2018). The bituminous modulus starts in the middle of the IRC:115 Appendix III.8.4 range. All three are scaled together until the analysis gives exactly the design overlay. Each target bowl is then run through the FWD Analysis engine as a check." } },
+            "acceptedAnswer": { "@type": "Answer", "text": "In section 3, the subgrade modulus comes from the CBR and the granular modulus from its thickness (IRC:37-2018). The bituminous modulus starts in the middle of the IRC:115 Appendix III.8.4 range. All three are scaled together until the analysis gives exactly the design overlay. Each target bowl is then run through the FWD Analysis engine as a check." } },
           { "@type": "Question", "name": "What test spacing does it use?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Both sections use IRC:115-2014 Table 2. Section 1 multiplies the Table 2 value by the section length in km (Note 1). Section 2 does not, but it may add points for the Eq 1 minimum. Their spacing can therefore be different." } },
+            "acceptedAnswer": { "@type": "Answer", "text": "Sections 1 and 3 use IRC:115-2014 Table 2. Section 1 multiplies the Table 2 value by the section length in km (Note 1). Section 3 does not, but it may add points for the Eq 1 minimum. Their spacing can therefore be different." } },
           { "@type": "Question", "name": "Can it allow for milling?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Enter the existing crust as it is before milling. The new BC + DBM is the total new bituminous, including the milled depth put back. In section 1 the FWD test is always before milling. In section 2 it can be before or after. IRC:115-2014 has no milling formula, so this is an engineering method. Cores must confirm that the part left is sound." } },
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Enter the existing crust as it is before milling. The new BC + DBM is the total new bituminous, including the milled depth put back. In section 1 the FWD test is always before milling. In section 3 it can be before or after. IRC:115-2014 has no milling formula, so this is an engineering method. Cores must confirm that the part left is sound." } },
           { "@type": "Question", "name": "Can I open FWD Target projects?",
             "acceptedAnswer": { "@type": "Answer", "text": "Yes. FWD Reverse Calculation replaces FWD Target, and it opens .fwt projects from FWD Target v1.1 with section 1 blank. FWD Target v1.1 can open new projects, but it ignores section 1 and removes those inputs if you save." } },
           { "@type": "Question", "name": "What files can it save?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Section 1 saves CSV files. Section 2 saves a Word report, an Excel workbook and an Excel field checklist. Calculated values are marked as not an original FWD run." } }
+            "acceptedAnswer": { "@type": "Answer", "text": "Section 1 saves CSV files. Section 2 saves an Excel file. Section 3 saves a Word report, an Excel workbook and an Excel field checklist. Calculated values are marked as not an original FWD run." } }
         ]
       }
     ]
@@ -144,18 +144,18 @@
           <div class="cta-row">
             <a class="btn btn-amber" href="/downloads/FWD-Reverse-Calculation.exe" download="FWD-Reverse-Calculation.exe">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-              Download for Windows <small>660 KB · .exe</small>
+              Download for Windows <small>748 KB · .exe</small>
             </a>
             <a class="btn btn-soft" href="#features">See what it does</a>
           </div>
           <ul class="facts">
-            <li class="inset-pill">v2.4</li>
+            <li class="inset-pill">v2.5</li>
             <li class="inset-pill">Single .exe · no install</li>
             <li class="inset-pill">Light &amp; dark</li>
           </ul>
           <details class="hash">
             <summary>Verify the download (SHA-256)</summary>
-            <code class="inset">003F32FD24FF324D29D8E702B5E488CBAD8D4B0185EBF5CA7B82F2F1B82BECD5</code>
+            <code class="inset">78712BFFE73B7BBD6A80A2F6358E95F2B457461074BF31C61B2017CC61FD3563</code>
             <p>In PowerShell: <code>Get-FileHash "FWD-Reverse-Calculation.exe"</code></p>
           </details>
         </div>
@@ -171,7 +171,7 @@
       <div class="section-head">
         <p class="kicker">Features</p>
         <h2>Plan before the survey, then check the original files</h2>
-        <p class="section-lead">Section 1 checks a proposed overlay without FWD files and checks original files. Section 2 has the FWD Target pages. Each section has its own inputs.</p>
+        <p class="section-lead">Section 1 checks a proposed overlay without FWD files and checks original files. Section 2 extracts the XYZ of the test points from the drawings. Section 3 has the FWD Target pages. Each section has its own inputs.</p>
       </div>
 
       <div class="feature-rows">
@@ -182,7 +182,7 @@
               <li><b>New in v2.4: import from a divided road.</b> FWD Analysis's LHS and RHS sections are merged into one row per chainage, taking the critical side (thicker overlay, lower CBR, thinner crust). No more repeated or overlapping rows</li>
               <li><b>New in v2.4:</b> Import reads the carriageway of each section from FWD Analysis v2.2 (roads that change carriageway)</li>
               <li><b>New in v2.3: roads that change carriageway along their length.</b> A Carriageway column in the sections grid (blank = the choice above; includes Intermediate lane) gives each section its own wheel paths, Table 2 spacing and inner-lane runs. The plan, survey time order, tables, CSV files and the original-file check follow it. Old projects open and plan as before</li>
-              <li><b>New in v2.2: Import</b> (<kbd>Ctrl</kbd> + <kbd>I</kbd>) fills both sections from a project link file (.apj), an FWD Analysis project (.dfp) or a Pavement Design project (.pave), with a tick-list preview first: project details, category, carriageway, terrain, condition, season, design msa, homogeneous sections with existing crust and CBR, and the FWD overlay</li>
+              <li><b>New in v2.2: Import</b> (<kbd>Ctrl</kbd> + <kbd>I</kbd>) fills Sections 1 and 3 from a project link file (.apj), an FWD Analysis project (.dfp) or a Pavement Design project (.pave), with a tick-list preview first: project details, category, carriageway, terrain, condition, season, design msa, homogeneous sections with existing crust and CBR, and the FWD overlay</li>
               <li><b>New in v2.2: Link project</b> (<kbd>Ctrl</kbd> + <kbd>L</kbd>): Save writes only the project details to the shared .apj, and only where they are empty. Targets and simulated drops are estimates, so they are never written as results</li>
               <li>Uniform sections, skipped lengths, existing crust, milling and proposed BC + DBM</li>
               <li>Lanes each way are set by the carriageway, from single-lane to twelve-lane divided</li>
@@ -219,9 +219,24 @@
           <div class="shot-well inset"><img src="/assets/fwd-reverse-calculation/fwd-reverse-calculation-filecheck.webp" width="1200" height="767" loading="lazy" alt="Original file check page with temperature, limits and confirmations"></div>
         </article>
 
+        <article class="feature-row raised" style="grid-template-columns:1fr">
+          <div class="feature-text">
+            <h3>Section 2: XYZ extraction</h3>
+            <ul class="features">
+              <li><b>New in v2.5: a new Section 2, XYZ extraction.</b> Import the alignment and topo drawings (DWG or DXF) to get East, North, Lat, Long and level for each test point</li>
+              <li>Test points come from the simulated raw drops, an Excel file or a paste from Excel. Copy the table or export it to Excel</li>
+              <li>Positions are computed from the drawing. They are not GPS readings</li>
+              <li>Repeat rows of a point get a small random variation (0 to 5) in the last Deg-Min digit. It is not a measured difference</li>
+              <li>DWG files need the free ODA File Converter, which is not included</li>
+              <li>Optional levels from an online earth service where the topo has no cover: off by default, and the app asks before sending coordinates</li>
+              <li>Design targets is now Section 3. Older projects still open</li>
+            </ul>
+          </div>
+        </article>
+
         <article class="feature-row raised">
           <div class="feature-text">
-            <h3>Section 2: design inputs and milling</h3>
+            <h3>Section 3: design inputs and milling</h3>
             <ul class="features">
               <li>Existing crust, subgrade CBR, new BC and DBM, and milling depth for each homogeneous section</li>
               <li>Enter the existing crust as it is before milling. The new BC + DBM includes the milled depth put back</li>
@@ -234,7 +249,7 @@
 
         <article class="feature-row raised">
           <div class="feature-text">
-            <h3>Section 2: target deflection band</h3>
+            <h3>Section 3: target deflection band</h3>
             <ul class="features">
               <li>The layer moduli and deflection band that lead to the design overlay</li>
               <li>Expected D0–D1200 bowl band at 40 kN for the survey temperature and season, remaining life, and strains after the overlay</li>
@@ -246,7 +261,7 @@
 
         <article class="feature-row raised">
           <div class="feature-text">
-            <h3>Section 2: survey plan and survey check</h3>
+            <h3>Section 3: survey plan and survey check</h3>
             <ul class="features">
               <li>Table 2 spacing, staggered LHS and RHS points, and the Eq 1 minimum number of points</li>
               <li>Excel field checklist with blank reading columns</li>
@@ -278,7 +293,7 @@
       <div class="faq">
         <details class="raised">
           <summary>What does FWD Reverse Calculation do?</summary>
-          <p>It has two separate sections. Section 1 estimates layer moduli without FWD files, checks a proposed overlay as a planning estimate, and checks original KUAB .fwd files. Section 2 finds the deflection band that leads to a design overlay, plans the FWD survey and checks the real survey. Both use the FWD Analysis method to IRC:115-2014.</p>
+          <p>It has three sections. Section 1 estimates layer moduli without FWD files, checks a proposed overlay as a planning estimate, and checks original KUAB .fwd files. Section 2 extracts the XYZ of the test points from the alignment and topo drawings. Section 3 finds the deflection band that leads to a design overlay, plans the FWD survey and checks the real survey. Sections 1 and 3 use the FWD Analysis method to IRC:115-2014.</p>
         </details>
         <details class="raised">
           <summary>Are the results an original FWD run?</summary>
@@ -286,7 +301,7 @@
         </details>
         <details class="raised">
           <summary>Does it generate deflection readings?</summary>
-          <p>It does not make readings or .fwd files. Section 1 can calculate simulated drops for planning. They can be saved only as CSV files, with "not an original FWD run" on every row. The simulated drops include drop-to-drop variation, so copied-drop checks may not recognise them: keep them apart from survey data. The air temperature in those files is an assumed value that no calculation uses. Section 2 writes no deflections for stations, and the reading columns in its field checklist are blank.</p>
+          <p>It does not make readings or .fwd files. Section 1 can calculate simulated drops for planning. They can be saved only as CSV files, with "not an original FWD run" on every row. The simulated drops include drop-to-drop variation, so copied-drop checks may not recognise them: keep them apart from survey data. The air temperature in those files is an assumed value that no calculation uses. Section 3 writes no deflections for stations, and the reading columns in its field checklist are blank.</p>
         </details>
         <details class="raised">
           <summary>How are moduli estimated without FWD files?</summary>
@@ -302,15 +317,15 @@
         </details>
         <details class="raised">
           <summary>How is the target deflection worked out?</summary>
-          <p>In section 2, the subgrade modulus comes from the CBR and the granular modulus from its thickness (IRC:37-2018). The bituminous modulus starts in the middle of the IRC:115 Appendix III.8.4 range. All three are scaled together until the analysis gives exactly the design overlay. Each target bowl is then run through the FWD Analysis engine as a check.</p>
+          <p>In section 3, the subgrade modulus comes from the CBR and the granular modulus from its thickness (IRC:37-2018). The bituminous modulus starts in the middle of the IRC:115 Appendix III.8.4 range. All three are scaled together until the analysis gives exactly the design overlay. Each target bowl is then run through the FWD Analysis engine as a check.</p>
         </details>
         <details class="raised">
           <summary>What test spacing does it use?</summary>
-          <p>Both sections use IRC:115-2014 Table 2. Section 1 multiplies the Table 2 value by the section length in km (Note 1). Section 2 does not, but it may add points for the Eq 1 minimum. Their spacing can therefore be different.</p>
+          <p>Sections 1 and 3 use IRC:115-2014 Table 2. Section 1 multiplies the Table 2 value by the section length in km (Note 1). Section 3 does not, but it may add points for the Eq 1 minimum. Their spacing can therefore be different.</p>
         </details>
         <details class="raised">
           <summary>Can it allow for milling?</summary>
-          <p>Yes. Enter the existing crust as it is before milling. The new BC + DBM is the total new bituminous, including the milled depth put back. In section 1 the FWD test is always before milling. In section 2 it can be before or after. IRC:115-2014 has no milling formula, so this is an engineering method. Cores must confirm that the part left is sound.</p>
+          <p>Yes. Enter the existing crust as it is before milling. The new BC + DBM is the total new bituminous, including the milled depth put back. In section 1 the FWD test is always before milling. In section 3 it can be before or after. IRC:115-2014 has no milling formula, so this is an engineering method. Cores must confirm that the part left is sound.</p>
         </details>
         <details class="raised">
           <summary>Can I open FWD Target projects?</summary>
@@ -318,7 +333,7 @@
         </details>
         <details class="raised">
           <summary>What files can it save?</summary>
-          <p>Section 1 saves CSV files. Section 2 saves a Word report, an Excel workbook and an Excel field checklist. Calculated values are marked as not an original FWD run.</p>
+          <p>Section 1 saves CSV files. Section 2 saves an Excel file. Section 3 saves a Word report, an Excel workbook and an Excel field checklist. Calculated values are marked as not an original FWD run.</p>
         </details>
       </div>
     </section>
