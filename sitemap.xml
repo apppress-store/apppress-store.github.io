@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://apppress-store.github.io/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://apppress-store.github.io/assets/og-image.png</image:loc></image:image>
@@ -76,6 +76,18 @@
     <image:image><image:loc>https://apppress-store.github.io/assets/strip-plan/strip-plan-dark-mode.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://apppress-store.github.io/cbr-reverse-calculator/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://apppress-store.github.io/assets/cbr-reverse-calculator/target-cbr-sample-schedule-equivalent-loads.webp</image:loc></image:image>
+    <image:image><image:loc>https://apppress-store.github.io/assets/cbr-reverse-calculator/cbr-reverse-calculator-project-inputs.webp</image:loc></image:image>
+    <image:image><image:loc>https://apppress-store.github.io/assets/cbr-reverse-calculator/estimated-soil-properties-report.webp</image:loc></image:image>
+    <image:image><image:loc>https://apppress-store.github.io/assets/cbr-reverse-calculator/cbr-reverse-pdf-soil-report.webp</image:loc></image:image>
+    <image:image><image:loc>https://apppress-store.github.io/assets/cbr-reverse-calculator/cbr-reverse-calculation-method.webp</image:loc></image:image>
+    <image:image><image:loc>https://apppress-store.github.io/assets/cbr-reverse-calculator/cbr-reverse-calculator-dark-mode.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://apppress-store.github.io/score-the-alignments/</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -126,6 +138,7 @@
     <image:image><image:loc>https://apppress-store.github.io/assets/fwd-reverse-calculation/fwd-reverse-calculation-results.webp</image:loc></image:image>
     <image:image><image:loc>https://apppress-store.github.io/assets/fwd-reverse-calculation/fwd-reverse-calculation-inputs.webp</image:loc></image:image>
     <image:image><image:loc>https://apppress-store.github.io/assets/fwd-reverse-calculation/fwd-reverse-calculation-filecheck.webp</image:loc></image:image>
+    <image:image><image:loc>https://apppress-store.github.io/assets/fwd-reverse-calculation/fwd-reverse-calculation-xyz.webp</image:loc></image:image>
     <image:image><image:loc>https://apppress-store.github.io/assets/fwd-reverse-calculation/fwd-reverse-calculation-design-inputs.webp</image:loc></image:image>
     <image:image><image:loc>https://apppress-store.github.io/assets/fwd-reverse-calculation/fwd-reverse-calculation-targets.webp</image:loc></image:image>
     <image:image><image:loc>https://apppress-store.github.io/assets/fwd-reverse-calculation/fwd-reverse-calculation-survey-plan.webp</image:loc></image:image>

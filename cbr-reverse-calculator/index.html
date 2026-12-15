@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CBR Reverse Calculator – Target CBR, Equivalent Loads &amp; Estimated Soil Properties</title>
+  <meta name="description" content="Free Windows calculator that works back from a target CBR: a sample schedule by chainage, generated target CBR within a band, equivalent loads at 2.5 mm and 5.0 mm, and estimated soil properties from historical records, with PDF, CSV and HTML output. Estimates, not laboratory test results.">
+  <meta name="keywords" content="CBR reverse calculation, target CBR, CBR equivalent load, CBR load at 2.5 mm, CBR load at 5 mm, IS 2720 Part 16, soil CBR sample schedule, estimated soil properties, subgrade CBR, highway DPR, soil report">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://apppress-store.github.io/cbr-reverse-calculator/">
+  <meta name="theme-color" content="#ECEEF2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2A2D33" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="App Press Store">
+  <meta property="og:url" content="https://apppress-store.github.io/cbr-reverse-calculator/">
+  <meta property="og:title" content="CBR Reverse Calculator – Target CBR, Equivalent Loads &amp; Estimated Soil Properties">
+  <meta property="og:description" content="Free Windows calculator: target CBR by chainage, equivalent loads and estimated soil properties, with PDF and CSV output. Estimates, not test results.">
+  <meta property="og:image" content="https://apppress-store.github.io/assets/cbr-reverse-calculator/og-cbr-reverse-calculator.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CBR Reverse Calculator schedule page with target CBR and equivalent loads">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CBR Reverse Calculator – Target CBR, Equivalent Loads &amp; Estimated Soil Properties">
+  <meta name="twitter:description" content="Free Windows calculator for target CBR, equivalent loads and estimated soil properties.">
+  <meta name="twitter:image" content="https://apppress-store.github.io/assets/cbr-reverse-calculator/og-cbr-reverse-calculator.png">
+
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/cbr-reverse-calculator-icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://apppress-store.github.io/cbr-reverse-calculator/#app",
+        "name": "CBR Reverse Calculator",
+        "alternateName": [
+          "Target CBR Calculator",
+          "CBR Equivalent Load Calculator"
+        ],
+        "url": "https://apppress-store.github.io/cbr-reverse-calculator/",
+        "description": "Free Windows calculator that works back from a target CBR: a sample schedule by chainage, generated target CBR within a band, equivalent loads at 2.5 mm and 5.0 mm, and estimated soil properties from historical records, with PDF, CSV and HTML output. Estimates, not laboratory test results.",
+        "applicationCategory": "EngineeringApplication",
+        "applicationSubCategory": "Highway engineering",
+        "operatingSystem": "Windows",
+        "softwareVersion": "1.0",
+        "fileSize": "295KB",
+        "downloadUrl": "https://apppress-store.github.io/downloads/CBR-Reverse-Calculator.exe",
+        "image": "https://apppress-store.github.io/assets/cbr-reverse-calculator-icon.png",
+        "screenshot": [
+          "https://apppress-store.github.io/assets/cbr-reverse-calculator/target-cbr-sample-schedule-equivalent-loads.webp",
+          "https://apppress-store.github.io/assets/cbr-reverse-calculator/cbr-reverse-calculator-project-inputs.webp",
+          "https://apppress-store.github.io/assets/cbr-reverse-calculator/estimated-soil-properties-report.webp",
+          "https://apppress-store.github.io/assets/cbr-reverse-calculator/cbr-reverse-pdf-soil-report.webp"
+        ],
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "App Press Store",
+          "url": "https://apppress-store.github.io/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "App Press Store",
+            "item": "https://apppress-store.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "CBR Reverse Calculator",
+            "item": "https://apppress-store.github.io/cbr-reverse-calculator/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://apppress-store.github.io/cbr-reverse-calculator/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are these CBR test results?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. CBR Reverse Calculator is only a reverse calculation. Target CBR values are generated within the band you enter, loads are mathematical equivalents, and soil properties are estimates drawn from historical records. Every report says so in its notes. Do not present the output as a laboratory or accredited test report."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are the equivalent loads worked out?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Equivalent load = target CBR ÷ 100 × standard load, with the IS 2720 Part 16 standard loads of 1,370 kgf at 2.5 mm and 2,055 kgf at 5.0 mm penetration."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where do the soil properties come from?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each sample's grain size, Atterberg limits, MDD, OMC and free swell index are taken from one of 111 historical soil records (6.70 % to 9.10 % CBR), chosen at random with more weight on records of similar CBR. CBR explains little of these properties, so treat them as rough estimates only."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it need the internet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only for the optional soil map lookup, which sends the latitude and longitude you enter to the ISRIC SoilGrids map service when you press Look up. Everything else works offline. The PDF is made with Microsoft Edge or Google Chrome, already on most Windows PCs."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('apppress-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="App Press Store home">
+      <span class="logo raised" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><rect x="5" y="8" width="22" height="14" rx="3.5"/><path d="M16 22v4M11 27h10"/></svg>
+      </span>
+      <span class="brand-name">App Press <b>Store</b></span>
+    </a>
+    <div class="top-actions">
+      <a class="icon-btn" href="/#home" aria-label="Search all apps" title="Search all apps">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+      </a>
+      <button class="switch" id="themeSwitch" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
+        <span class="switch-label switch-off">Light</span>
+        <span class="switch-label switch-on">Dark</span>
+        <span class="switch-knob" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ OVERVIEW ============ -->
+    <section id="overview" class="section app-page">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">App Press Store</a><span aria-hidden="true">›</span><span>CBR Reverse Calculator</span></nav>
+
+      <div class="hero">
+        <div>
+          <div class="app-top">
+            <img class="app-icon" src="/assets/cbr-reverse-calculator-icon.png" width="64" height="64" alt="CBR Reverse Calculator icon">
+            <p class="eyebrow inset-pill"><span class="dot"></span> Free · Windows · Soil &amp; subgrade</p>
+          </div>
+          <h1>CBR Reverse Calculator: <span class="amber-text">target CBR &amp; equivalent loads</span></h1>
+          <p class="lead">CBR Reverse Calculator is free Windows software that works back from a <b>target CBR</b>. It lays out a <b>sample schedule by chainage</b>, gives each sample a target CBR within your band, works out the <b>equivalent loads</b> at 2.5 mm and 5.0 mm, and adds <b>estimated soil properties</b> from historical records. <b>Only a reverse calculation, not a laboratory test</b>: every value is an estimate.</p>
+          <div class="cta-row">
+            <a class="btn btn-amber" href="/downloads/CBR-Reverse-Calculator.exe" download="CBR-Reverse-Calculator.exe">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+              Download for Windows <small>295 KB · .exe</small>
+            </a>
+            <a class="btn btn-soft" href="#features">See what it does</a>
+          </div>
+          <ul class="facts">
+            <li class="inset-pill">v1.0</li>
+            <li class="inset-pill">Single .exe · no install</li>
+            <li class="inset-pill">Light &amp; dark</li>
+          </ul>
+          <details class="hash">
+            <summary>Verify the download (SHA-256)</summary>
+            <code class="inset">7530A9CA481D633D96D63B71D28566714E4E50356643BA823C30A1ECF7C5D05C</code>
+            <p>In PowerShell: <code>Get-FileHash "CBR-Reverse-Calculator.exe"</code></p>
+          </details>
+        </div>
+        <div class="shot-well inset hero-shot">
+          <img class="shot-light" src="/assets/cbr-reverse-calculator/target-cbr-sample-schedule-equivalent-loads.webp" width="1200" height="794" alt="Schedule page: one row per sample with chainage, target CBR and equivalent loads">
+          <img class="shot-dark" src="/assets/cbr-reverse-calculator/cbr-reverse-calculator-dark-mode.webp" width="1200" height="794" alt="Schedule page in dark mode">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section id="features" class="section">
+      <div class="section-head">
+        <p class="kicker">Features</p>
+        <h2>From a CBR band to a soil report</h2>
+        <p class="section-lead">Enter the chainage, spacing and CBR band, generate the samples, check or edit each target, and print the report.</p>
+      </div>
+
+      <div class="feature-rows">
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>Sample schedule by chainage</h3>
+            <ul class="features">
+              <li>From, To and spacing in km; To is always the last station, with a shorter final interval when needed</li>
+              <li>Optional chainage variation per sample (± m) when generating; 0 keeps every station exactly on the spacing</li>
+              <li>Report reference with the financial year taken from the report date</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/cbr-reverse-calculator/cbr-reverse-calculator-project-inputs.webp" width="1200" height="794" loading="lazy" alt="Project page with report details, sampling inputs and the soil map lookup"></div>
+        </article>
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>Target CBR and equivalent loads</h3>
+            <ul class="features">
+              <li>A target CBR for each sample, generated within Base CBR ± variation, and editable sample by sample</li>
+              <li>Equivalent loads at 2.5 mm (1,370 kgf) and 5.0 mm (2,055 kgf) standard loads</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/cbr-reverse-calculator/target-cbr-sample-schedule-equivalent-loads.webp" width="1200" height="794" loading="lazy" alt="Schedule page with generated target CBR and equivalent loads for each sample"></div>
+        </article>
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>Estimated soil properties</h3>
+            <ul class="features">
+              <li>Grain size, Atterberg limits, MDD, OMC and free swell index for each sample, from 111 historical records weighted toward similar CBR</li>
+              <li>Report in pages of the sample count you choose, with notes that state the values are estimates</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/cbr-reverse-calculator/estimated-soil-properties-report.webp" width="1200" height="794" loading="lazy" alt="Soil report page with estimated soil properties by sample"></div>
+        </article>
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>PDF, CSV and HTML</h3>
+            <ul class="features">
+              <li>A4 PDF with your logo, header text, footer address and footer logos</li>
+              <li>CSV with every sample, its target, loads and record, and the soil map result</li>
+              <li>Save projects (.cbrp) and share details with other AppPress apps through Link project (.apj)</li>
+            </ul>
+          </div>
+          <div class="shot-well inset"><img src="/assets/cbr-reverse-calculator/cbr-reverse-pdf-soil-report.webp" width="1200" height="794" loading="lazy" alt="PDF soil report page made from a sample road"></div>
+        </article>
+      </div>
+
+      <div class="validation raised">
+        <h3>Good to know</h3>
+        <ul class="features">
+          <li>The optional soil map lookup gives the most probable WRB soil group at one point from ISRIC SoilGrids (about 250 m resolution). It needs internet, sends only the latitude and longitude, and does not change the estimates</li>
+          <li>District and taluk names come from the Local Government Directory (LGD) and are for context only</li>
+          <li>The PDF is made with Microsoft Edge or Google Chrome; HTML and CSV need neither</li>
+        </ul>
+        <p class="note"><b>Calculation aid only.</b> Target CBR values are generated, loads are mathematical equivalents and soil properties are estimates from historical records. They are not laboratory results and must not be presented as a laboratory or accredited test report.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="section">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>CBR reverse calculation questions</h2>
+      </div>
+      <div class="faq">
+        <details class="raised">
+          <summary>Are these CBR test results?</summary>
+          <p>No. CBR Reverse Calculator is only a reverse calculation. Target CBR values are generated within the band you enter, loads are mathematical equivalents, and soil properties are estimates drawn from historical records. Every report says so in its notes. Do not present the output as a laboratory or accredited test report.</p>
+        </details>
+        <details class="raised">
+          <summary>How are the equivalent loads worked out?</summary>
+          <p>Equivalent load = target CBR ÷ 100 × standard load, with the IS 2720 Part 16 standard loads of 1,370 kgf at 2.5 mm and 2,055 kgf at 5.0 mm penetration.</p>
+        </details>
+        <details class="raised">
+          <summary>Where do the soil properties come from?</summary>
+          <p>Each sample's grain size, Atterberg limits, MDD, OMC and free swell index are taken from one of 111 historical soil records (6.70 % to 9.10 % CBR), chosen at random with more weight on records of similar CBR. CBR explains little of these properties, so treat them as rough estimates only.</p>
+        </details>
+        <details class="raised">
+          <summary>Does it need the internet?</summary>
+          <p>Only for the optional soil map lookup, which sends the latitude and longitude you enter to the ISRIC SoilGrids map service when you press Look up. Everything else works offline. The PDF is made with Microsoft Edge or Google Chrome, already on most Windows PCs.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ INSTALL + RELATED ============ -->
+    <section id="install" class="section">
+      <div class="section-head">
+        <p class="kicker">Install</p>
+        <h2>Download &amp; run</h2>
+        <p class="section-lead">CBR Reverse Calculator is a single .exe that uses the .NET Framework 4 built into Windows 10 and 11. There's no installer.</p>
+      </div>
+      <ol class="steps">
+        <li class="step raised"><span class="step-num inset">1</span><h3>Download</h3><p>Click <b>Download for Windows</b>. If your browser flags the new file, choose <b>Keep</b>.</p></li>
+        <li class="step raised"><span class="step-num inset">2</span><h3>Open it</h3><p>On <b>“Windows protected your PC”</b>, click <b>More info → Run anyway</b>.</p></li>
+        <li class="step raised"><span class="step-num inset">3</span><h3>Generate</h3><p>Press <b>Generate</b> to make a schedule from the default values, then <b>PDF</b> or <b>CSV</b>.</p></li>
+      </ol>
+      <p class="tip inset">Step-by-step help for Chrome, Edge and SmartScreen warnings: <a href="/#install">Download &amp; install guide</a>.</p>
+
+      <a class="related raised" href="/#pavepress">
+        <img class="app-icon" src="/assets/pavepress-icon.png" width="64" height="64" alt="">
+        <span>
+          <span class="kicker">Design with the subgrade CBR</span>
+          <span class="tile-name">Pavement Design — IRC:37-2018 flexible pavement design</span>
+          <span class="tile-desc">Flexible pavement design from design traffic and subgrade CBR.</span>
+        </span>
+        <span class="tile-go">View <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
+      </a>
+      <a class="related raised" href="/fwd-reverse-calculation/">
+        <img class="app-icon" src="/assets/fwd-reverse-calculation-icon.png" width="64" height="64" alt="">
+        <span>
+          <span class="kicker">Another reverse calculation</span>
+          <span class="tile-name">FWD Reverse Calculation</span>
+          <span class="tile-desc">Overlay planning and IRC:115-2014 design targets without FWD files.</span>
+        </span>
+        <span class="tile-go">View <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><a href="/">App Press Store</a> · Free Windows apps, ready in one press</p>
+    <p class="muted">CBR Reverse Calculator is an independent tool. Soil map data: ISRIC SoilGrids. Administrative names: Local Government Directory (LGD), Ministry of Panchayati Raj.</p>
+  </footer>
+
+  <nav class="dock raised" aria-label="Sections">
+    <span class="dock-indicator inset" aria-hidden="true"></span>
+    <a class="dock-item is-active" href="#overview" data-section="overview">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg>
+      <span>Overview</span>
+    </a>
+    <a class="dock-item" href="#features" data-section="features">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>
+      <span>Features</span>
+    </a>
+    <a class="dock-fab" href="/downloads/CBR-Reverse-Calculator.exe" download="CBR-Reverse-Calculator.exe" aria-label="Download CBR Reverse Calculator">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+    </a>
+    <a class="dock-item" href="#faq" data-section="faq">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.4M12 16.5h.01"/></svg>
+      <span>FAQ</span>
+    </a>
+    <a class="dock-item" href="#install" data-section="install">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h10M9 12h10M9 18h10M5 6h.01M5 12h.01M5 18h.01"/></svg>
+      <span>Install</span>
+    </a>
+  </nav>
+
+  <script src="/app.js"></script>
+</body>
+</html>
