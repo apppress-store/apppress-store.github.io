@@ -143,4 +143,11 @@
     <image:image><image:loc>https://apppress-store.github.io/assets/fwd-reverse-calculation/fwd-reverse-calculation-targets.webp</image:loc></image:image>
     <image:image><image:loc>https://apppress-store.github.io/assets/fwd-reverse-calculation/fwd-reverse-calculation-survey-plan.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://apppress-store.github.io/installer/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://apppress-store.github.io/assets/apppress-installer/installer-light.webp</image:loc></image:image>
+  </url>
 </urlset>

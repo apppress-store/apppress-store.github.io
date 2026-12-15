@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AppPress Apps Installer – everything the AppPress apps need, in one place</title>
+  <meta name="description" content="Free Windows tool that checks and installs what the AppPress apps need: the apps themselves, Python 3.13 and its libraries, FFmpeg, Blender and more. Every download comes from the vendor's own site and is checked against its SHA-256.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://apppress-store.github.io/installer/">
+  <meta name="theme-color" content="#ECEEF2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#2A2D33" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="App Press Store">
+  <meta property="og:url" content="https://apppress-store.github.io/installer/">
+  <meta property="og:title" content="AppPress Apps Installer">
+  <meta property="og:description" content="Check and install the AppPress apps and everything they need, in one window. Hash-checked downloads from the vendors' own sites.">
+  <meta property="og:image" content="https://apppress-store.github.io/assets/apppress-installer/installer-light.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/apppress-installer-icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AppPress Apps Installer",
+    "url": "https://apppress-store.github.io/installer/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Windows",
+    "softwareVersion": "1.0.0",
+    "fileSize": "175KB",
+    "downloadUrl": "https://apppress-store.github.io/downloads/AppPress-Installer.exe",
+    "image": "https://apppress-store.github.io/assets/apppress-installer-icon.png",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+    "publisher": { "@type": "Organization", "name": "App Press Store", "url": "https://apppress-store.github.io/" }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('apppress-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="App Press Store home">
+      <span class="logo raised" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><rect x="5" y="8" width="22" height="14" rx="3.5"/><path d="M16 22v4M11 27h10"/></svg>
+      </span>
+      <span class="brand-name">App Press <b>Store</b></span>
+    </a>
+    <div class="top-actions">
+      <a class="icon-btn" href="/#home" aria-label="Search all apps" title="Search all apps">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+      </a>
+      <button class="switch" id="themeSwitch" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
+        <span class="switch-label switch-off">Light</span>
+        <span class="switch-label switch-on">Dark</span>
+        <span class="switch-knob" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ OVERVIEW ============ -->
+    <section id="overview" class="section app-page">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">App Press Store</a><span aria-hidden="true">›</span><span>AppPress Apps Installer</span></nav>
+
+      <div class="hero">
+        <div>
+          <div class="app-top">
+            <img class="app-icon" src="/assets/apppress-installer-icon.png" width="64" height="64" alt="AppPress Apps Installer icon">
+            <p class="eyebrow inset-pill"><span class="dot"></span> Free · Windows · Optional</p>
+          </div>
+          <h1>AppPress Apps Installer: <span class="amber-text">everything the apps need</span>, in one place</h1>
+          <p class="lead">One window that checks what is on your PC and installs what is missing: the <b>AppPress apps</b>, <b>Python 3.13</b> and its libraries, <b>FFmpeg</b> and <b>Blender</b>. It also finds ODA File Converter, AutoCAD, Excel, a browser and .NET, and links to their vendors. You don't need it: every app can still be downloaded on its own.</p>
+          <div class="cta-row">
+            <a class="btn btn-amber" href="/downloads/AppPress-Installer.exe" download="AppPress-Installer.exe">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+              Download for Windows <small>175 KB · .exe</small>
+            </a>
+            <a class="btn btn-soft" href="#features">See what it does</a>
+          </div>
+          <ul class="facts">
+            <li class="inset-pill">v1.0.0</li>
+            <li class="inset-pill">Single .exe</li>
+            <li class="inset-pill">Light &amp; dark</li>
+          </ul>
+          <details class="hash">
+            <summary>Verify the download (SHA-256)</summary>
+            <code class="inset">326D530D67CE21EB1F7F7F4D6C39A16B5010163AD08530F0BD2E2292C4AE3460</code>
+            <p>In PowerShell: <code>Get-FileHash "AppPress-Installer.exe"</code></p>
+          </details>
+        </div>
+        <div class="shot-well inset hero-shot">
+          <img class="shot-light" src="/assets/apppress-installer/installer-light.webp" width="1200" height="774" alt="AppPress Apps Installer: list of apps and tools with installed and latest versions">
+          <img class="shot-dark" src="/assets/apppress-installer/installer-dark.webp" width="1200" height="774" alt="AppPress Apps Installer in dark mode">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section id="features" class="section">
+      <div class="section-head">
+        <p class="kicker">Features</p>
+        <h2>Check, install and keep up to date</h2>
+        <p class="section-lead">Pick an app's set at the top, or search. You see exactly what will be installed before anything happens.</p>
+      </div>
+
+      <div class="feature-rows">
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>What is installed, at a glance</h3>
+            <ul class="features">
+              <li>Installed version, latest version and status for every app and tool</li>
+              <li>Sets for each app (for example LA Plan &amp; Cost or 3D video) tick what that app is missing</li>
+              <li>Install, update, repair or uninstall from one button; a log of every step</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>Safe downloads</h3>
+            <ul class="features">
+              <li>Only from the vendors' own sites (python.org, PyPI, blender.org, Microsoft, the App Press Store)</li>
+              <li>Every file is checked against its SHA-256 before it runs; a file that does not match is deleted</li>
+              <li>Installs for your user only; Windows asks for administrator permission once, only when an item needs it</li>
+              <li>The list of apps is signed, so the installer only accepts a list published by App Press Store</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature-row raised">
+          <div class="feature-text">
+            <h3>Anything else, searched online</h3>
+            <ul class="features">
+              <li>Type a program that is not in the list (for example QGIS) to see its latest stable release from Microsoft's winget catalogue</li>
+              <li>QGIS updates keep your plugins: they are listed, your profile is backed up first and checked afterwards</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="validation raised">
+        <h3>Good to know</h3>
+        <ul class="features">
+          <li>Licensed or vendor-only software (AutoCAD, Civil 3D, Excel, ODA File Converter) is not installed: the installer finds it and opens the vendor's page</li>
+          <li>IITPAVE and KGPBACK are not supplied: if you have your own copy, the installer checks the files and puts them where the pavement apps look</li>
+          <li>Online search needs winget (App Installer), which comes with Windows 10 and 11</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="section">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>Installer questions</h2>
+      </div>
+      <div class="faq">
+        <details class="raised">
+          <summary>Do I need the installer to use an AppPress app?</summary>
+          <p>No. Each app is still a single .exe you can download from its own page. The installer is a shortcut for setting up a PC, mainly when an app needs other programs such as Python, FFmpeg or Blender.</p>
+        </details>
+        <details class="raised">
+          <summary>Where does it put things?</summary>
+          <p>The apps go to your user's Programs folder with a Start menu entry under AppPress. Tools such as FFmpeg and Blender go to your user folder and are added to your PATH. The log is in %LOCALAPPDATA%\AppPress\logs.</p>
+        </details>
+        <details class="raised">
+          <summary>How does it update?</summary>
+          <p>On start it reads the signed list from App Press Store. If a newer installer is listed, an Update installer button appears. Nothing updates without your click.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ INSTALL ============ -->
+    <section id="install" class="section">
+      <div class="section-head">
+        <p class="kicker">Install</p>
+        <h2>Download &amp; run</h2>
+        <p class="section-lead">The installer is a single .exe that uses the .NET Framework 4 built into Windows 10 and 11.</p>
+      </div>
+      <ol class="steps">
+        <li class="step raised"><span class="step-num inset">1</span><h3>Download</h3><p>Click <b>Download for Windows</b>. If your browser flags the new file, choose <b>Keep</b>.</p></li>
+        <li class="step raised"><span class="step-num inset">2</span><h3>Open it</h3><p>On <b>“Windows protected your PC”</b>, click <b>More info → Run anyway</b>.</p></li>
+        <li class="step raised"><span class="step-num inset">3</span><h3>Pick a set</h3><p>Choose an app's set at the top, check the list, then press <b>Install selected</b>.</p></li>
+      </ol>
+      <p class="tip inset">Step-by-step help for Chrome, Edge and SmartScreen warnings: <a href="/#install">Download &amp; install guide</a>.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><a href="/">App Press Store</a> · Free Windows apps, ready in one press</p>
+    <p class="muted">Python, FFmpeg, Blender, winget and the vendor programs it links to belong to their own publishers and are under their own licences.</p>
+  </footer>
+
+  <nav class="dock raised" aria-label="Sections">
+    <span class="dock-indicator inset" aria-hidden="true"></span>
+    <a class="dock-item is-active" href="#overview" data-section="overview">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg>
+      <span>Overview</span>
+    </a>
+    <a class="dock-item" href="#features" data-section="features">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>
+      <span>Features</span>
+    </a>
+    <a class="dock-fab" href="/downloads/AppPress-Installer.exe" download="AppPress-Installer.exe" aria-label="Download AppPress Apps Installer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+    </a>
+    <a class="dock-item" href="#faq" data-section="faq">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.4M12 16.5h.01"/></svg>
+      <span>FAQ</span>
+    </a>
+    <a class="dock-item" href="#install" data-section="install">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h10M9 12h10M9 18h10M5 6h.01M5 12h.01M5 18h.01"/></svg>
+      <span>Install</span>
+    </a>
+  </nav>
+
+  <script src="/app.js"></script>
+</body>
+</html>
