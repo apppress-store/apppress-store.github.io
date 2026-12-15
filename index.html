@@ -69,8 +69,8 @@
         "applicationCategory": "BusinessApplication",
         "applicationSubCategory": "Civil engineering design",
         "operatingSystem": "Windows 10, Windows 11",
-        "softwareVersion": "1.4",
-        "fileSize": "445KB",
+        "softwareVersion": "1.5",
+        "fileSize": "592KB",
         "downloadUrl": "https://apppress-store.github.io/downloads/Pavement-Design.exe",
         "image": "https://apppress-store.github.io/assets/pavepress-icon.png",
         "screenshot": "https://apppress-store.github.io/assets/pave-layers-light.webp",
@@ -156,11 +156,11 @@
            data-search="pavepress pavement design road highway flexible bituminous irc irc37 irc:37 2018 iitpave msa cbr subgrade traffic cvpd vdf ldf ctb ctsb sami rap wmm gsb dbm bc civil engineering excel import xlsx workbook pdf report">
           <span class="tile-top">
             <img class="app-icon" src="assets/pavepress-icon.png" width="64" height="64" alt="">
-            <span class="version inset-pill">v1.4</span>
+            <span class="version inset-pill">v1.5</span>
           </span>
           <span class="tile-name">Pavement Design</span>
           <span class="tile-desc">IRC:37-2018 flexible pavement design with built-in IITPAVE-style analysis.</span>
-          <span class="tile-meta">Windows 10 &amp; 11 · 445 KB · Light &amp; dark</span>
+          <span class="tile-meta">Windows 10 &amp; 11 · 592 KB · Light &amp; dark</span>
           <span class="tile-go">View details
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
           </span>
@@ -415,7 +415,7 @@
             <h3>Pavement Design</h3>
             <p>IRC:37-2018 flexible pavement design with built-in IITPAVE-style analysis. Formerly PavePress.</p>
           </div>
-          <span class="version inset-pill">v1.4</span>
+          <span class="version inset-pill">v1.5</span>
         </div>
 
         <div class="modes" role="tablist" aria-label="Pavement Design pages">
@@ -440,19 +440,23 @@
               <li>Bituminous fatigue, subgrade rutting, CTB fatigue (Eq. 3.5) and cumulative fatigue damage</li>
               <li>Auto minimum-safe crust, auto VG30/VG40 binder (Table 9.1), code checks with clause references</li>
               <li>Submission-format PDF and Excel (live formulas), HTML report, CSV; save and open .pave projects</li>
-              <li><b>New in v1.4: Link project</b> (<kbd>Ctrl</kbd> + <kbd>L</kbd>): Pavement Design, FWD Analysis, Traffic Analysis and Axle Load Analysis share one project link file (.apj), so project details, traffic, VDF / axle load spectrum, FWD existing sections and the pavement proposal are entered once and offered to the other apps with a tick-list preview</li>
+              <li><b>New in v1.5: Auto crust follows the IRC:37-2018 catalogue for BC</b>: Auto now picks BC 30 or BC 40 as the plates do, then finds the thinnest safe DBM by analysis. Cemented, RAP and CTSB pavements can use a single 40 or 50 mm layer, or BC 30 + DBM up to 20 msa</li>
+              <li><b>New in v1.5: Auto crust options</b>: alongside the recommended crust, Auto can offer an equivalent one built up from the lower catalogue column (e.g. BC 30 + DBM 70 beside BC 40 + DBM 60). Pick either; the report shows only the adopted thickness</li>
+              <li><b>New in v1.5: Word report</b>: one press writes a Pavement Design Report (.docx) with cover, contents, calculations and annexures, plus a Submittals folder (calculations workbook, design file, and IITPAVE input and output when you have your own copy of IITPAVE). PDF, HTML and CSV are under <b>More</b></li>
+              <li><b>New in v1.5: Check with IITPAVE</b> (Results &amp; checks): compares the strains with your own copy of IITPAVE in under a second. IITPAVE is not supplied; the app's own results stay as they are</li>
+              <li><b>Link project</b> (<kbd>Ctrl</kbd> + <kbd>L</kbd>): Pavement Design, FWD Analysis, Traffic Analysis and Axle Load Analysis share one project link file (.apj), so project details, traffic, VDF / axle load spectrum, FWD existing sections and the pavement proposal are entered once and offered to the other apps with a tick-list preview</li>
               <li><b>Import from Excel</b> (<kbd>Ctrl</kbd> + <kbd>I</kbd>) — opens an existing IRC:37-2018 design workbook (.xlsx), including copies merged with a cost estimate; reads project, traffic, CBR, crust and material inputs, and lists what was imported, what to check and a workbook-versus-app comparison of the results. The workbook is only read, never changed.</li>
               <li>Optional report logos — client or authority on the left, consultant on the right — on every PDF page, the HTML report and the Excel design sheet</li>
             </ul>
             <a class="btn btn-amber btn-wide" href="downloads/Pavement-Design.exe" download="Pavement-Design.exe">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
               Download for Windows
-              <small>445 KB · .exe</small>
+              <small>592 KB · .exe</small>
             </a>
             <p class="after-dl">Browser or Windows warning? <a href="#install">Here's what to click</a>.</p>
             <details class="hash">
               <summary>Verify the download (SHA-256)</summary>
-              <code class="inset">273D15021E8716BD945D0AA190D13D9C56975163B48FB66236FC3706659A31A7</code>
+              <code class="inset">6CBBB1DCFE199728BB1481C621C2DDE3750B39C0DE0BA582E7F60976C499E19A</code>
               <p>In PowerShell: <code>Get-FileHash "Pavement-Design.exe"</code></p>
             </details>
             <p class="cross-link">Need the design msa? <a href="/traffic-analysis/">Traffic Analysis</a> works it out from your traffic surveys and exports a .pave file that opens here. Choosing between routes first? <a href="/score-the-alignments/">Score the Alignments</a> runs the IRC:SP:19 Appendix-8 alignment option study. Evaluating an existing road? <a href="/deflectpress/">FWD Analysis</a> does FWD analysis and IRC:115 overlay design.</p>
