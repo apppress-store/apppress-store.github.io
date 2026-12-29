@@ -69,8 +69,8 @@
         "applicationCategory": "BusinessApplication",
         "applicationSubCategory": "Civil engineering design",
         "operatingSystem": "Windows 10, Windows 11",
-        "softwareVersion": "1.7",
-        "fileSize": "698KB",
+        "softwareVersion": "1.8",
+        "fileSize": "780KB",
         "downloadUrl": "https://apppress-store.github.io/downloads/Pavement-Design.exe",
         "image": "https://apppress-store.github.io/assets/pavepress-icon.png",
         "screenshot": "https://apppress-store.github.io/assets/pave-layers-light.webp",
@@ -156,11 +156,11 @@
            data-search="pavepress pavement design road highway flexible bituminous irc irc37 irc:37 2018 iitpave msa cbr subgrade traffic cvpd vdf ldf ctb ctsb sami rap wmm gsb dbm bc civil engineering excel import xlsx workbook pdf report">
           <span class="tile-top">
             <img class="app-icon" src="assets/pavepress-icon.png" width="64" height="64" alt="">
-            <span class="version inset-pill">v1.7</span>
+            <span class="version inset-pill">v1.8</span>
           </span>
           <span class="tile-name">Pavement Design</span>
           <span class="tile-desc">IRC:37-2018 flexible pavement design with built-in IITPAVE-style analysis.</span>
-          <span class="tile-meta">Windows 10 &amp; 11 · 698 KB · Light &amp; dark</span>
+          <span class="tile-meta">Windows 10 &amp; 11 · 780 KB · Light &amp; dark</span>
           <span class="tile-go">View details
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
           </span>
@@ -415,7 +415,7 @@
             <h3>Pavement Design</h3>
             <p>IRC:37-2018 flexible pavement design with built-in IITPAVE-style analysis. Formerly PavePress.</p>
           </div>
-          <span class="version inset-pill">v1.7</span>
+          <span class="version inset-pill">v1.8</span>
         </div>
 
         <div class="modes" role="tablist" aria-label="Pavement Design pages">
@@ -436,16 +436,21 @@
               <li><b>Traffic:</b> classwise CVPD with Excel paste, growth, LDF, VDF (Table 4.2 or axle survey), design MSA, stage construction</li>
               <li><b>Subgrade:</b> adopted CBR or 90th/80th percentile of tests, effective CBR for a weaker embankment, MR with the 100 MPa cap</li>
               <li>All six IRC pavement types, plus a custom layer stack</li>
-              <li>Built-in multilayer elastic solver, checked against IRC:37 Annex III and II.4 (within about 0.3%) — no separate IITPAVE run</li>
+              <li>Built-in multilayer elastic solver, checked against IRC:37 Annex III and II.4 (within about 0.3%)</li>
               <li>Bituminous fatigue, subgrade rutting, CTB fatigue (Eq. 3.5) and cumulative fatigue damage</li>
               <li>Auto minimum-safe crust, auto VG30/VG40 binder (Table 9.1), code checks with clause references</li>
               <li>Submission-format PDF and Excel (live formulas), HTML report, CSV; save and open .pave projects</li>
-              <li><b>New in v1.7: Export formats</b>: Excel and PDF export ask for a format. Format 1 (Department) is the unchanged default. Format 2 (SHDP) gives Design Traffic, a design page for the full period and one for the stage period, and Crust Details</li>
-              <li><b>New in v1.7: Optional SHDP inputs</b>: full-period BC / DBM and existing pavement thicknesses for the Format 2 pages. They are saved only when entered and don't change the design</li>
+              <li><b>New in v1.8: Design traffic input</b>: enter the design traffic N directly if you already have it; the reports then state only the msa</li>
+              <li><b>New in v1.8: Code page numbers</b>: every clause, equation, table and annex reference in the PDF, HTML and Word reports gives its code-book page, for example "IRC:58-2015 cl. 5.8.6.1 (p. 13)"</li>
+              <li><b>New in v1.8: Critical locations figure</b>: the Format 1 PDF and the Word report show where the critical strains and stresses are taken in your crust, in the style of the IRC:37 figures. It is not in the Format 2 (SHDP) pages</li>
+              <li><b>New in v1.8: PCC layer</b> in the custom crust (E 30 000 MPa, μ 0.20 adopted by default and editable for each PCC layer; the report also quotes the 0.15 of IRC:58 cl. 5.8.4.1), checked to IRC:58-2015: the stress at the bottom of the PCC, worked out at 0.80 MPa contact pressure, against the flexural strength 0.7 √fck (PCC grade on the Cemented layers page, default M30) must give a ratio below 0.45. A PCC fatigue check (IRC:58-2015 cl. 5.8.6), set out like the CTB check, gives the fatigue life from the stress ratio, which must not be less than the design traffic, and the cumulative fatigue damage when an axle-load spectrum is entered. It also warns when bituminous is laid directly on PCC, when the PCC is thinner than 200 mm, or when there is less than 100 mm of bituminous over it above 20 msa, and checks the support below. The checks are in both export formats, the annexure and the Word report</li>
+              <li><b>New in v1.8: Format 0 (Plain)</b> is the default PDF format: the design data, the IITPAVE analysis and IITPAVE's screens with the values used highlighted, without code-book references, the figure page or the annexure. In Excel, Format 0 gives the same sheets without code-book references or the Code Checks sheet</li>
+              <li><b>Export formats</b>: Excel and PDF export ask for a format. Format 1 (Department) is the full submission format. Format 2 (SHDP) gives Design Traffic, a design page for the full period and one for the stage period, and Crust Details</li>
+              <li><b>Optional SHDP inputs</b>: full-period BC / DBM and existing pavement thicknesses for the Format 2 pages. They are saved only when entered and don't change the design</li>
               <li><b>Auto crust follows the IRC:37-2018 catalogue for BC</b>: Auto now picks BC 30 or BC 40 as the plates do, then finds the thinnest safe DBM by analysis. Cemented, RAP and CTSB pavements can use a single 40 or 50 mm layer, or BC 30 + DBM up to 20 msa</li>
               <li><b>Auto crust options</b>: alongside the recommended crust, Auto can offer an equivalent one built up from the lower catalogue column (e.g. BC 30 + DBM 70 beside BC 40 + DBM 60). Pick either; the report shows only the adopted thickness</li>
               <li><b>Word report</b>: one press writes a Pavement Design Report (.docx) with cover, contents, calculations and annexures, plus a Submittals folder (calculations workbook, design file, and IITPAVE input and output when you have your own copy of IITPAVE). PDF, HTML and CSV are under <b>More</b></li>
-              <li><b>Check with IITPAVE</b> (Results &amp; checks): compares the strains with your own copy of IITPAVE in under a second. IITPAVE is not supplied; the app's own results stay as they are</li>
+              <li><b>New in v1.8: Run IITPAVE</b> on the Pavement Layers page (the Results &amp; checks button has the same name). PDF and Excel exports run your own copy of IITPAVE: its strains go into the checks and its input and result screens into the report. The values used are highlighted in yellow on IITPAVE's own result screens, with the reason for each (code, clause and page) beneath them, and the Format 1 analysis page gives the code and clause for each item. If the app can't find IITPAVE, it asks for its folder. IITPAVE is not supplied</li>
               <li><b>Link project</b> (<kbd>Ctrl</kbd> + <kbd>L</kbd>): Pavement Design, FWD Analysis, Traffic Analysis and Axle Load Analysis share one project link file (.apj), so project details, traffic, VDF / axle load spectrum, FWD existing sections and the pavement proposal are entered once and offered to the other apps with a tick-list preview</li>
               <li><b>Import from Excel</b> (<kbd>Ctrl</kbd> + <kbd>I</kbd>) — opens an existing IRC:37-2018 design workbook (.xlsx), including copies merged with a cost estimate; reads project, traffic, CBR, crust and material inputs, and lists what was imported, what to check and a workbook-versus-app comparison of the results. The workbook is only read, never changed.</li>
               <li>Optional report logos — client or authority on the left, consultant on the right — on every PDF page, the HTML report and the Excel design sheet</li>
@@ -453,12 +458,12 @@
             <a class="btn btn-amber btn-wide" href="downloads/Pavement-Design.exe" download="Pavement-Design.exe">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
               Download for Windows
-              <small>698 KB · .exe</small>
+              <small>780 KB · .exe</small>
             </a>
             <p class="after-dl">Browser or Windows warning? <a href="#install">Here's what to click</a>.</p>
             <details class="hash">
               <summary>Verify the download (SHA-256)</summary>
-              <code class="inset">4A7EC82112848FB97F9AD1F335A14D82CD25CAC8F02E9C97A7A5DEBDC293A9BA</code>
+              <code class="inset">1FADE78E06878CB5822E6ED9C4D403FFFC79E736B063ABC863B90BF2268F6BA7</code>
               <p>In PowerShell: <code>Get-FileHash "Pavement-Design.exe"</code></p>
             </details>
             <p class="cross-link">Need the design msa? <a href="/traffic-analysis/">Traffic Analysis</a> works it out from your traffic surveys and exports a .pave file that opens here. Choosing between routes first? <a href="/score-the-alignments/">Score the Alignments</a> runs the IRC:SP:19 Appendix-8 alignment option study. Evaluating an existing road? <a href="/deflectpress/">FWD Analysis</a> does FWD analysis and IRC:115 overlay design.</p>
@@ -471,7 +476,7 @@
           <div class="faq faq-compact">
             <details class="raised">
               <summary>Do I still need IITPAVE?</summary>
-              <p>No. Pavement Design has its own multilayer elastic solver. It was checked against the IRC:37-2018 Annex III examples (all six pavement types at CBR 10%) and Annex II.4, and agrees within about 0.3%.</p>
+              <p>Not for the design itself. Pavement Design has its own multilayer elastic solver, checked against the IRC:37-2018 Annex III examples (all six pavement types at CBR 10%) and Annex II.4, within about 0.3%. For submissions, the PDF and Excel exports run your own copy of IITPAVE and put its input and result screens in the report. IITPAVE is not supplied.</p>
             </details>
             <details class="raised">
               <summary>Are the IRC catalogue plates included?</summary>

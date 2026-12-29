@@ -9,7 +9,7 @@ Free Windows apps, ready in one press: focused tools with a soft, pressed-button
 | App | What it does | Download |
 |---|---|---|
 | **Dual Wallpaper** v1.0 | A different wallpaper on every monitor, the same image on all, or one image spanned across. Follows Windows light/dark mode. | [`downloads/DualWallpaperSoft.exe`](downloads/DualWallpaperSoft.exe) (64 KB) |
-| **Pavement Design** v1.7 (formerly PavePress) | IRC:37-2018 flexible pavement design with built-in IITPAVE-style analysis, code checks, Word/PDF/Excel submission reports and import from existing IRC:37 Excel designs. An engineering design aid: a qualified engineer must verify and sign off the design. | [`downloads/Pavement-Design.exe`](downloads/Pavement-Design.exe) (698 KB) |
+| **Pavement Design** v1.8 (formerly PavePress) | IRC:37-2018 flexible pavement design with built-in IITPAVE-style analysis, code checks, Word/PDF/Excel submission reports and import from existing IRC:37 Excel designs. An engineering design aid: a qualified engineer must verify and sign off the design. | [`downloads/Pavement-Design.exe`](downloads/Pavement-Design.exe) (780 KB) |
 | **FWD Analysis** v2.2 (formerly DeflectPress) | FWD analysis software: falling weight deflectometer back calculation, homogeneous sections, remaining life and IRC:115-2014 overlay design. Page: [`/deflectpress/`](deflectpress/index.html). An engineering design aid. | [`downloads/FWD-Analysis.exe`](downloads/FWD-Analysis.exe) (890 KB) |
 | **Traffic Analysis** v1.2 | Traffic survey analysis to IRC: TVC with ADT/AADT, TMC with junction flow diagrams, OD survey, axle load VDF, speed and delay, and design traffic in msa (exports to Pavement Design). Page: [`/traffic-analysis/`](traffic-analysis/index.html). An engineering aid. | [`downloads/Traffic-Analysis.exe`](downloads/Traffic-Analysis.exe) (760 KB) |
 | **Axle Load Analysis** v1.2 | Axle load survey analysis to IRC:37-2018: VDF by class and direction (Eq 4.1–4.4), AADT-weighted VDF, axle load spectrum, legal axle load (overloading) check and IRC:SP:19 data checks, with Excel import. Page: [`/axle-load-analysis/`](axle-load-analysis/index.html). An engineering aid. | [`downloads/Axle-Load-Analysis.exe`](downloads/Axle-Load-Analysis.exe) (219 KB) |
@@ -25,7 +25,7 @@ The apps work on Windows 10 and 11, with no installer and no extra runtimes. The
 
 SHA-256:
 - `DualWallpaperSoft.exe`: `052EF9118CF12EC91DCE9071B8E9ECBF26F999B18371FDF8688AAA798C92F775`
-- `Pavement-Design.exe`: `4A7EC82112848FB97F9AD1F335A14D82CD25CAC8F02E9C97A7A5DEBDC293A9BA`
+- `Pavement-Design.exe`: `1FADE78E06878CB5822E6ED9C4D403FFFC79E736B063ABC863B90BF2268F6BA7`
 - `FWD-Analysis.exe`: `4AE89A8BAF609A29D68DAA69A2DE2618C1D78469A254D669005A6323DBCFFF82`
 - `FWD-Reverse-Calculation.exe`: `63DB8DC43D6CEC8A399CEA71EDEB9BF96ABA231692FC142BC3D1D084FFC9256A`
 - `Traffic-Analysis.exe`: `C3698F256D5D2CD967DA835DB83C748ADFF24CC090F873C91CD29155CE8AC507`
